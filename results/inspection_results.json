@@ -1,0 +1,1149 @@
+{
+  "summary": {
+    "photos_taken": 124,
+    "photos_with_damage_scenario": 15,
+    "defects_found": 41,
+    "by_class": {
+      "corrosion": 8,
+      "crack": 7,
+      "dent": 26
+    },
+    "by_severity": {
+      "critical": 9,
+      "high": 13,
+      "medium": 19,
+      "low": 0
+    },
+    "by_status": {
+      "confirmed": 17,
+      "to verify": 24
+    }
+  },
+  "defects": [
+    {
+      "id": 1,
+      "class": "corrosion",
+      "confidence": 0.38,
+      "status": "confirmed",
+      "severity": "critical",
+      "reasons": [
+        "base: corrosion = high",
+        "location: nose is a high-risk zone (+1)"
+      ],
+      "zone": "nose",
+      "zone_priority": "high",
+      "waypoint": 7,
+      "drone_position": [
+        0.47,
+        4.41,
+        3.0
+      ],
+      "pass": "side",
+      "aircraft_position": [
+        1.53,
+        1.25
+      ],
+      "box_area": 0.007,
+      "source_image": "66690_westjetencoreq400damage_270137_jpg.rf.6b48d8093084df37976065c2d80c7656.jpg",
+      "annotated_image": "annotated/wp007.jpg",
+      "crop": "crops/defect001_corrosion.jpg"
+    },
+    {
+      "id": 2,
+      "class": "crack",
+      "confidence": 0.06,
+      "status": "to verify",
+      "severity": "critical",
+      "reasons": [
+        "base: crack = high",
+        "location: nose is a high-risk zone (+1)"
+      ],
+      "zone": "nose",
+      "zone_priority": "high",
+      "waypoint": 7,
+      "drone_position": [
+        0.47,
+        4.41,
+        3.0
+      ],
+      "pass": "side",
+      "aircraft_position": [
+        1.61,
+        2.18
+      ],
+      "box_area": 0.006,
+      "source_image": "66690_westjetencoreq400damage_270137_jpg.rf.6b48d8093084df37976065c2d80c7656.jpg",
+      "annotated_image": "annotated/wp007.jpg",
+      "crop": "crops/defect002_crack.jpg"
+    },
+    {
+      "id": 3,
+      "class": "crack",
+      "confidence": 0.807,
+      "status": "confirmed",
+      "severity": "critical",
+      "reasons": [
+        "base: crack = high",
+        "location: engine_left is a high-risk zone (+1)",
+        "size: large defect (43% of the image) (+1)"
+      ],
+      "zone": "engine_left",
+      "zone_priority": "high",
+      "waypoint": 23,
+      "drone_position": [
+        13.27,
+        9.8,
+        3.0
+      ],
+      "pass": "side",
+      "aircraft_position": [
+        13.33,
+        6.74
+      ],
+      "box_area": 0.426,
+      "source_image": "IMG_20230512_131458_jpg.rf.5a27a7add3c0b64bf9de3817fd60fba0.jpg",
+      "annotated_image": "annotated/wp023.jpg",
+      "crop": "crops/defect003_crack.jpg"
+    },
+    {
+      "id": 4,
+      "class": "crack",
+      "confidence": 0.552,
+      "status": "confirmed",
+      "severity": "critical",
+      "reasons": [
+        "base: crack = high",
+        "location: engine_left is a high-risk zone (+1)"
+      ],
+      "zone": "engine_left",
+      "zone_priority": "high",
+      "waypoint": 23,
+      "drone_position": [
+        13.27,
+        9.8,
+        3.0
+      ],
+      "pass": "side",
+      "aircraft_position": [
+        13.69,
+        7.15
+      ],
+      "box_area": 0.051,
+      "source_image": "IMG_20230512_131458_jpg.rf.5a27a7add3c0b64bf9de3817fd60fba0.jpg",
+      "annotated_image": "annotated/wp023.jpg",
+      "crop": "crops/defect004_crack.jpg"
+    },
+    {
+      "id": 5,
+      "class": "corrosion",
+      "confidence": 0.596,
+      "status": "confirmed",
+      "severity": "high",
+      "reasons": [
+        "base: corrosion = high"
+      ],
+      "zone": "wing_left",
+      "zone_priority": "medium",
+      "waypoint": 28,
+      "drone_position": [
+        15.46,
+        14.24,
+        3.0
+      ],
+      "pass": "side",
+      "aircraft_position": [
+        17.64,
+        13.51
+      ],
+      "box_area": 0.003,
+      "source_image": "IMG_20230413_124355_jpg.rf.754cf893fb14b0a14fc150530668a259.jpg",
+      "annotated_image": "annotated/wp028.jpg",
+      "crop": "crops/defect005_corrosion.jpg"
+    },
+    {
+      "id": 6,
+      "class": "dent",
+      "confidence": 0.484,
+      "status": "confirmed",
+      "severity": "medium",
+      "reasons": [
+        "base: dent = medium"
+      ],
+      "zone": "wing_left",
+      "zone_priority": "medium",
+      "waypoint": 28,
+      "drone_position": [
+        15.46,
+        14.24,
+        3.0
+      ],
+      "pass": "side",
+      "aircraft_position": [
+        18.2,
+        13.65
+      ],
+      "box_area": 0.002,
+      "source_image": "IMG_20230413_124355_jpg.rf.754cf893fb14b0a14fc150530668a259.jpg",
+      "annotated_image": "annotated/wp028.jpg",
+      "crop": "crops/defect006_dent.jpg"
+    },
+    {
+      "id": 7,
+      "class": "dent",
+      "confidence": 0.124,
+      "status": "to verify",
+      "severity": "medium",
+      "reasons": [
+        "base: dent = medium"
+      ],
+      "zone": "wing_left",
+      "zone_priority": "medium",
+      "waypoint": 28,
+      "drone_position": [
+        15.46,
+        14.24,
+        3.0
+      ],
+      "pass": "side",
+      "aircraft_position": [
+        18.38,
+        13.17
+      ],
+      "box_area": 0.002,
+      "source_image": "IMG_20230413_124355_jpg.rf.754cf893fb14b0a14fc150530668a259.jpg",
+      "annotated_image": "annotated/wp028.jpg",
+      "crop": "crops/defect007_dent.jpg"
+    },
+    {
+      "id": 8,
+      "class": "dent",
+      "confidence": 0.065,
+      "status": "to verify",
+      "severity": "medium",
+      "reasons": [
+        "base: dent = medium"
+      ],
+      "zone": "wing_left",
+      "zone_priority": "medium",
+      "waypoint": 28,
+      "drone_position": [
+        15.46,
+        14.24,
+        3.0
+      ],
+      "pass": "side",
+      "aircraft_position": [
+        18.36,
+        12.69
+      ],
+      "box_area": 0.003,
+      "source_image": "IMG_20230413_124355_jpg.rf.754cf893fb14b0a14fc150530668a259.jpg",
+      "annotated_image": "annotated/wp028.jpg",
+      "crop": "crops/defect008_dent.jpg"
+    },
+    {
+      "id": 9,
+      "class": "dent",
+      "confidence": 0.061,
+      "status": "to verify",
+      "severity": "medium",
+      "reasons": [
+        "base: dent = medium"
+      ],
+      "zone": "wing_left",
+      "zone_priority": "medium",
+      "waypoint": 28,
+      "drone_position": [
+        15.46,
+        14.24,
+        3.0
+      ],
+      "pass": "side",
+      "aircraft_position": [
+        18.18,
+        13.59
+      ],
+      "box_area": 0.006,
+      "source_image": "IMG_20230413_124355_jpg.rf.754cf893fb14b0a14fc150530668a259.jpg",
+      "annotated_image": "annotated/wp028.jpg",
+      "crop": "crops/defect009_dent.jpg"
+    },
+    {
+      "id": 10,
+      "class": "corrosion",
+      "confidence": 0.191,
+      "status": "to verify",
+      "severity": "high",
+      "reasons": [
+        "base: corrosion = high"
+      ],
+      "zone": "wing_left",
+      "zone_priority": "medium",
+      "waypoint": 31,
+      "drone_position": [
+        16.74,
+        16.95,
+        3.0
+      ],
+      "pass": "side",
+      "aircraft_position": [
+        18.8,
+        15.73
+      ],
+      "box_area": 0.022,
+      "source_image": "20220424_140525_007_jpg.rf.7cfaee0aa98ad0dfc7d762f0b8afb7dd.jpg",
+      "annotated_image": "annotated/wp031.jpg",
+      "crop": "crops/defect010_corrosion.jpg"
+    },
+    {
+      "id": 11,
+      "class": "corrosion",
+      "confidence": 0.076,
+      "status": "to verify",
+      "severity": "high",
+      "reasons": [
+        "base: corrosion = high"
+      ],
+      "zone": "wing_left",
+      "zone_priority": "medium",
+      "waypoint": 31,
+      "drone_position": [
+        16.74,
+        16.95,
+        3.0
+      ],
+      "pass": "side",
+      "aircraft_position": [
+        18.73,
+        15.17
+      ],
+      "box_area": 0.004,
+      "source_image": "20220424_140525_007_jpg.rf.7cfaee0aa98ad0dfc7d762f0b8afb7dd.jpg",
+      "annotated_image": "annotated/wp031.jpg",
+      "crop": "crops/defect011_corrosion.jpg"
+    },
+    {
+      "id": 12,
+      "class": "corrosion",
+      "confidence": 0.063,
+      "status": "to verify",
+      "severity": "high",
+      "reasons": [
+        "base: corrosion = high"
+      ],
+      "zone": "wing_left",
+      "zone_priority": "medium",
+      "waypoint": 31,
+      "drone_position": [
+        16.74,
+        16.95,
+        3.0
+      ],
+      "pass": "side",
+      "aircraft_position": [
+        18.77,
+        14.98
+      ],
+      "box_area": 0.006,
+      "source_image": "20220424_140525_007_jpg.rf.7cfaee0aa98ad0dfc7d762f0b8afb7dd.jpg",
+      "annotated_image": "annotated/wp031.jpg",
+      "crop": "crops/defect012_corrosion.jpg"
+    },
+    {
+      "id": 13,
+      "class": "corrosion",
+      "confidence": 0.058,
+      "status": "to verify",
+      "severity": "high",
+      "reasons": [
+        "base: corrosion = high"
+      ],
+      "zone": "wing_left",
+      "zone_priority": "medium",
+      "waypoint": 31,
+      "drone_position": [
+        16.74,
+        16.95,
+        3.0
+      ],
+      "pass": "side",
+      "aircraft_position": [
+        18.83,
+        14.99
+      ],
+      "box_area": 0.014,
+      "source_image": "20220424_140525_007_jpg.rf.7cfaee0aa98ad0dfc7d762f0b8afb7dd.jpg",
+      "annotated_image": "annotated/wp031.jpg",
+      "crop": "crops/defect013_corrosion.jpg"
+    },
+    {
+      "id": 14,
+      "class": "crack",
+      "confidence": 0.671,
+      "status": "confirmed",
+      "severity": "high",
+      "reasons": [
+        "base: crack = high"
+      ],
+      "zone": "wing_left",
+      "zone_priority": "medium",
+      "waypoint": 40,
+      "drone_position": [
+        23.57,
+        20.45,
+        3.0
+      ],
+      "pass": "side",
+      "aircraft_position": [
+        22.08,
+        17.91
+      ],
+      "box_area": 0.02,
+      "source_image": "IMG_20230513_095516_jpg.rf.7b3bc657098e4f646ee8a9cec1718779.jpg",
+      "annotated_image": "annotated/wp040.jpg",
+      "crop": "crops/defect014_crack.jpg"
+    },
+    {
+      "id": 15,
+      "class": "crack",
+      "confidence": 0.056,
+      "status": "to verify",
+      "severity": "high",
+      "reasons": [
+        "base: crack = high"
+      ],
+      "zone": "wing_left",
+      "zone_priority": "medium",
+      "waypoint": 40,
+      "drone_position": [
+        23.57,
+        20.45,
+        3.0
+      ],
+      "pass": "side",
+      "aircraft_position": [
+        22.1,
+        18.04
+      ],
+      "box_area": 0.003,
+      "source_image": "IMG_20230513_095516_jpg.rf.7b3bc657098e4f646ee8a9cec1718779.jpg",
+      "annotated_image": "annotated/wp040.jpg",
+      "crop": "crops/defect015_crack.jpg"
+    },
+    {
+      "id": 16,
+      "class": "crack",
+      "confidence": 0.828,
+      "status": "confirmed",
+      "severity": "high",
+      "reasons": [
+        "base: crack = high"
+      ],
+      "zone": "tail_left",
+      "zone_priority": "medium",
+      "waypoint": 73,
+      "drone_position": [
+        37.81,
+        8.42,
+        3.0
+      ],
+      "pass": "side",
+      "aircraft_position": [
+        35.71,
+        6.03
+      ],
+      "box_area": 0.062,
+      "source_image": "IMG_20230513_100134_jpg.rf.6fadeec744d65de3a64fa110afdb0b6b.jpg",
+      "annotated_image": "annotated/wp073.jpg",
+      "crop": "crops/defect016_crack.jpg"
+    },
+    {
+      "id": 17,
+      "class": "dent",
+      "confidence": 0.597,
+      "status": "confirmed",
+      "severity": "medium",
+      "reasons": [
+        "base: dent = medium"
+      ],
+      "zone": "tail_left",
+      "zone_priority": "medium",
+      "waypoint": 82,
+      "drone_position": [
+        40.6,
+        0.55,
+        3.0
+      ],
+      "pass": "side",
+      "aircraft_position": [
+        36.95,
+        0.31
+      ],
+      "box_area": 0.017,
+      "source_image": "IMG_20230512_130225_jpg.rf.7f248b6848bffad0cf13cb9210647310.jpg",
+      "annotated_image": "annotated/wp082.jpg",
+      "crop": "crops/defect017_dent.jpg"
+    },
+    {
+      "id": 18,
+      "class": "dent",
+      "confidence": 0.465,
+      "status": "confirmed",
+      "severity": "medium",
+      "reasons": [
+        "base: dent = medium"
+      ],
+      "zone": "tail_left",
+      "zone_priority": "medium",
+      "waypoint": 82,
+      "drone_position": [
+        40.6,
+        0.55,
+        3.0
+      ],
+      "pass": "side",
+      "aircraft_position": [
+        37.34,
+        0.63
+      ],
+      "box_area": 0.126,
+      "source_image": "IMG_20230512_130225_jpg.rf.7f248b6848bffad0cf13cb9210647310.jpg",
+      "annotated_image": "annotated/wp082.jpg",
+      "crop": "crops/defect018_dent.jpg"
+    },
+    {
+      "id": 19,
+      "class": "dent",
+      "confidence": 0.695,
+      "status": "confirmed",
+      "severity": "medium",
+      "reasons": [
+        "base: dent = medium"
+      ],
+      "zone": "tail_right",
+      "zone_priority": "medium",
+      "waypoint": 94,
+      "drone_position": [
+        36.11,
+        -9.18,
+        3.0
+      ],
+      "pass": "side",
+      "aircraft_position": [
+        35.55,
+        -6.22
+      ],
+      "box_area": 0.032,
+      "source_image": "IMG_20230413_130147_jpg.rf.52b355557d4c326a6f6d5fb1affb7983.jpg",
+      "annotated_image": "annotated/wp094.jpg",
+      "crop": "crops/defect019_dent.jpg"
+    },
+    {
+      "id": 20,
+      "class": "dent",
+      "confidence": 0.434,
+      "status": "confirmed",
+      "severity": "medium",
+      "reasons": [
+        "base: dent = medium"
+      ],
+      "zone": "tail_right",
+      "zone_priority": "medium",
+      "waypoint": 94,
+      "drone_position": [
+        36.11,
+        -9.18,
+        3.0
+      ],
+      "pass": "side",
+      "aircraft_position": [
+        35.36,
+        -5.97
+      ],
+      "box_area": 0.002,
+      "source_image": "IMG_20230413_130147_jpg.rf.52b355557d4c326a6f6d5fb1affb7983.jpg",
+      "annotated_image": "annotated/wp094.jpg",
+      "crop": "crops/defect020_dent.jpg"
+    },
+    {
+      "id": 21,
+      "class": "dent",
+      "confidence": 0.377,
+      "status": "confirmed",
+      "severity": "medium",
+      "reasons": [
+        "base: dent = medium"
+      ],
+      "zone": "tail_right",
+      "zone_priority": "medium",
+      "waypoint": 94,
+      "drone_position": [
+        36.11,
+        -9.18,
+        3.0
+      ],
+      "pass": "side",
+      "aircraft_position": [
+        35.14,
+        -5.88
+      ],
+      "box_area": 0.025,
+      "source_image": "IMG_20230413_130147_jpg.rf.52b355557d4c326a6f6d5fb1affb7983.jpg",
+      "annotated_image": "annotated/wp094.jpg",
+      "crop": "crops/defect021_dent.jpg"
+    },
+    {
+      "id": 22,
+      "class": "dent",
+      "confidence": 0.249,
+      "status": "to verify",
+      "severity": "medium",
+      "reasons": [
+        "base: dent = medium"
+      ],
+      "zone": "tail_right",
+      "zone_priority": "medium",
+      "waypoint": 94,
+      "drone_position": [
+        36.11,
+        -9.18,
+        3.0
+      ],
+      "pass": "side",
+      "aircraft_position": [
+        35.2,
+        -5.87
+      ],
+      "box_area": 0.004,
+      "source_image": "IMG_20230413_130147_jpg.rf.52b355557d4c326a6f6d5fb1affb7983.jpg",
+      "annotated_image": "annotated/wp094.jpg",
+      "crop": "crops/defect022_dent.jpg"
+    },
+    {
+      "id": 23,
+      "class": "dent",
+      "confidence": 0.157,
+      "status": "to verify",
+      "severity": "medium",
+      "reasons": [
+        "base: dent = medium"
+      ],
+      "zone": "tail_right",
+      "zone_priority": "medium",
+      "waypoint": 94,
+      "drone_position": [
+        36.11,
+        -9.18,
+        3.0
+      ],
+      "pass": "side",
+      "aircraft_position": [
+        35.08,
+        -5.95
+      ],
+      "box_area": 0.003,
+      "source_image": "IMG_20230413_130147_jpg.rf.52b355557d4c326a6f6d5fb1affb7983.jpg",
+      "annotated_image": "annotated/wp094.jpg",
+      "crop": "crops/defect023_dent.jpg"
+    },
+    {
+      "id": 24,
+      "class": "dent",
+      "confidence": 0.134,
+      "status": "to verify",
+      "severity": "medium",
+      "reasons": [
+        "base: dent = medium"
+      ],
+      "zone": "tail_right",
+      "zone_priority": "medium",
+      "waypoint": 94,
+      "drone_position": [
+        36.11,
+        -9.18,
+        3.0
+      ],
+      "pass": "side",
+      "aircraft_position": [
+        35.33,
+        -6.51
+      ],
+      "box_area": 0.002,
+      "source_image": "IMG_20230413_130147_jpg.rf.52b355557d4c326a6f6d5fb1affb7983.jpg",
+      "annotated_image": "annotated/wp094.jpg",
+      "crop": "crops/defect024_dent.jpg"
+    },
+    {
+      "id": 25,
+      "class": "dent",
+      "confidence": 0.09,
+      "status": "to verify",
+      "severity": "medium",
+      "reasons": [
+        "base: dent = medium"
+      ],
+      "zone": "tail_right",
+      "zone_priority": "medium",
+      "waypoint": 94,
+      "drone_position": [
+        36.11,
+        -9.18,
+        3.0
+      ],
+      "pass": "side",
+      "aircraft_position": [
+        35.1,
+        -6.03
+      ],
+      "box_area": 0.005,
+      "source_image": "IMG_20230413_130147_jpg.rf.52b355557d4c326a6f6d5fb1affb7983.jpg",
+      "annotated_image": "annotated/wp094.jpg",
+      "crop": "crops/defect025_dent.jpg"
+    },
+    {
+      "id": 26,
+      "class": "dent",
+      "confidence": 0.071,
+      "status": "to verify",
+      "severity": "medium",
+      "reasons": [
+        "base: dent = medium"
+      ],
+      "zone": "tail_right",
+      "zone_priority": "medium",
+      "waypoint": 94,
+      "drone_position": [
+        36.11,
+        -9.18,
+        3.0
+      ],
+      "pass": "side",
+      "aircraft_position": [
+        35.07,
+        -5.95
+      ],
+      "box_area": 0.001,
+      "source_image": "IMG_20230413_130147_jpg.rf.52b355557d4c326a6f6d5fb1affb7983.jpg",
+      "annotated_image": "annotated/wp094.jpg",
+      "crop": "crops/defect026_dent.jpg"
+    },
+    {
+      "id": 27,
+      "class": "dent",
+      "confidence": 0.051,
+      "status": "to verify",
+      "severity": "medium",
+      "reasons": [
+        "base: dent = medium"
+      ],
+      "zone": "tail_right",
+      "zone_priority": "medium",
+      "waypoint": 94,
+      "drone_position": [
+        36.11,
+        -9.18,
+        3.0
+      ],
+      "pass": "side",
+      "aircraft_position": [
+        35.24,
+        -5.8
+      ],
+      "box_area": 0.002,
+      "source_image": "IMG_20230413_130147_jpg.rf.52b355557d4c326a6f6d5fb1affb7983.jpg",
+      "annotated_image": "annotated/wp094.jpg",
+      "crop": "crops/defect027_dent.jpg"
+    },
+    {
+      "id": 28,
+      "class": "dent",
+      "confidence": 0.051,
+      "status": "to verify",
+      "severity": "medium",
+      "reasons": [
+        "base: dent = medium"
+      ],
+      "zone": "tail_right",
+      "zone_priority": "medium",
+      "waypoint": 94,
+      "drone_position": [
+        36.11,
+        -9.18,
+        3.0
+      ],
+      "pass": "side",
+      "aircraft_position": [
+        35.57,
+        -6.22
+      ],
+      "box_area": 0.016,
+      "source_image": "IMG_20230413_130147_jpg.rf.52b355557d4c326a6f6d5fb1affb7983.jpg",
+      "annotated_image": "annotated/wp094.jpg",
+      "crop": "crops/defect028_dent.jpg"
+    },
+    {
+      "id": 29,
+      "class": "dent",
+      "confidence": 0.581,
+      "status": "confirmed",
+      "severity": "high",
+      "reasons": [
+        "base: dent = medium",
+        "location: engine_right is a high-risk zone (+1)"
+      ],
+      "zone": "engine_right",
+      "zone_priority": "high",
+      "waypoint": 148,
+      "drone_position": [
+        7.7,
+        -8.73,
+        3.0
+      ],
+      "pass": "side",
+      "aircraft_position": [
+        10.18,
+        -7.14
+      ],
+      "box_area": 0.005,
+      "source_image": "IMG_20230413_130011_jpg.rf.369caee64b3ae9a96f9215595b4a6684.jpg",
+      "annotated_image": "annotated/wp148.jpg",
+      "crop": "crops/defect029_dent.jpg"
+    },
+    {
+      "id": 30,
+      "class": "dent",
+      "confidence": 0.421,
+      "status": "confirmed",
+      "severity": "high",
+      "reasons": [
+        "base: dent = medium",
+        "location: engine_right is a high-risk zone (+1)"
+      ],
+      "zone": "engine_right",
+      "zone_priority": "high",
+      "waypoint": 148,
+      "drone_position": [
+        7.7,
+        -8.73,
+        3.0
+      ],
+      "pass": "side",
+      "aircraft_position": [
+        9.45,
+        -6.96
+      ],
+      "box_area": 0.005,
+      "source_image": "IMG_20230413_130011_jpg.rf.369caee64b3ae9a96f9215595b4a6684.jpg",
+      "annotated_image": "annotated/wp148.jpg",
+      "crop": "crops/defect030_dent.jpg"
+    },
+    {
+      "id": 31,
+      "class": "dent",
+      "confidence": 0.05,
+      "status": "to verify",
+      "severity": "high",
+      "reasons": [
+        "base: dent = medium",
+        "location: engine_right is a high-risk zone (+1)"
+      ],
+      "zone": "engine_right",
+      "zone_priority": "high",
+      "waypoint": 148,
+      "drone_position": [
+        7.7,
+        -8.73,
+        3.0
+      ],
+      "pass": "side",
+      "aircraft_position": [
+        9.41,
+        -6.46
+      ],
+      "box_area": 0.007,
+      "source_image": "IMG_20230413_130011_jpg.rf.369caee64b3ae9a96f9215595b4a6684.jpg",
+      "annotated_image": "annotated/wp148.jpg",
+      "crop": "crops/defect031_dent.jpg"
+    },
+    {
+      "id": 32,
+      "class": "corrosion",
+      "confidence": 0.746,
+      "status": "confirmed",
+      "severity": "critical",
+      "reasons": [
+        "base: corrosion = high",
+        "size: large defect (24% of the image) (+1)"
+      ],
+      "zone": "wing_left",
+      "zone_priority": "medium",
+      "waypoint": 179,
+      "drone_position": [
+        20.62,
+        9.9,
+        14.8
+      ],
+      "pass": "top",
+      "aircraft_position": [
+        20.63,
+        9.79
+      ],
+      "box_area": 0.238,
+      "source_image": "IMG_20230513_102342_jpg.rf.a31b97813e9fcd8d1efc0fc6d05a6f4e.jpg",
+      "annotated_image": "annotated/wp179.jpg",
+      "crop": "crops/defect032_corrosion.jpg"
+    },
+    {
+      "id": 33,
+      "class": "crack",
+      "confidence": 0.767,
+      "status": "confirmed",
+      "severity": "critical",
+      "reasons": [
+        "base: crack = high",
+        "location: engine_left is a high-risk zone (+1)",
+        "size: large defect (31% of the image) (+1)"
+      ],
+      "zone": "engine_left",
+      "zone_priority": "high",
+      "waypoint": 191,
+      "drone_position": [
+        15.13,
+        5.9,
+        14.8
+      ],
+      "pass": "top",
+      "aircraft_position": [
+        14.86,
+        6.01
+      ],
+      "box_area": 0.308,
+      "source_image": "IMG_20230512_124943_jpg.rf.70e6b09e6a750b7a01a6f58ad60e3a9a.jpg",
+      "annotated_image": "annotated/wp191.jpg",
+      "crop": "crops/defect033_crack.jpg"
+    },
+    {
+      "id": 34,
+      "class": "corrosion",
+      "confidence": 0.074,
+      "status": "to verify",
+      "severity": "critical",
+      "reasons": [
+        "base: corrosion = high",
+        "location: nose is a high-risk zone (+1)"
+      ],
+      "zone": "nose",
+      "zone_priority": "high",
+      "waypoint": 202,
+      "drone_position": [
+        4.41,
+        1.9,
+        14.8
+      ],
+      "pass": "top",
+      "aircraft_position": [
+        4.56,
+        2.52
+      ],
+      "box_area": 0.068,
+      "source_image": "20220424_140525_014_jpg.rf.84adbe9c46688f56c0bccf715ecd97ce.jpg",
+      "annotated_image": "annotated/wp202.jpg",
+      "crop": "crops/defect034_corrosion.jpg"
+    },
+    {
+      "id": 35,
+      "class": "dent",
+      "confidence": 0.698,
+      "status": "confirmed",
+      "severity": "high",
+      "reasons": [
+        "base: dent = medium",
+        "location: engine_left is a high-risk zone (+1)"
+      ],
+      "zone": "engine_left",
+      "zone_priority": "high",
+      "waypoint": 213,
+      "drone_position": [
+        15.41,
+        1.9,
+        14.8
+      ],
+      "pass": "top",
+      "aircraft_position": [
+        15.59,
+        2.15
+      ],
+      "box_area": 0.147,
+      "source_image": "IMG_20230513_103117_jpg.rf.c1d42081267d49c919b9f14a4d234443.jpg",
+      "annotated_image": "annotated/wp213.jpg",
+      "crop": "crops/defect035_dent.jpg"
+    },
+    {
+      "id": 36,
+      "class": "dent",
+      "confidence": 0.138,
+      "status": "to verify",
+      "severity": "medium",
+      "reasons": [
+        "base: dent = medium"
+      ],
+      "zone": "tail_left",
+      "zone_priority": "medium",
+      "waypoint": 233,
+      "drone_position": [
+        35.41,
+        1.9,
+        14.8
+      ],
+      "pass": "top",
+      "aircraft_position": [
+        35.85,
+        1.22
+      ],
+      "box_area": 0.005,
+      "source_image": "IMG_20230413_125958_jpg.rf.d915c2fea360a9a39efa5cbe4f081284.jpg",
+      "annotated_image": "annotated/wp233.jpg",
+      "crop": "crops/defect036_dent.jpg"
+    },
+    {
+      "id": 37,
+      "class": "dent",
+      "confidence": 0.111,
+      "status": "to verify",
+      "severity": "medium",
+      "reasons": [
+        "base: dent = medium"
+      ],
+      "zone": "tail_left",
+      "zone_priority": "medium",
+      "waypoint": 233,
+      "drone_position": [
+        35.41,
+        1.9,
+        14.8
+      ],
+      "pass": "top",
+      "aircraft_position": [
+        35.81,
+        1.74
+      ],
+      "box_area": 0.006,
+      "source_image": "IMG_20230413_125958_jpg.rf.d915c2fea360a9a39efa5cbe4f081284.jpg",
+      "annotated_image": "annotated/wp233.jpg",
+      "crop": "crops/defect037_dent.jpg"
+    },
+    {
+      "id": 38,
+      "class": "dent",
+      "confidence": 0.064,
+      "status": "to verify",
+      "severity": "medium",
+      "reasons": [
+        "base: dent = medium"
+      ],
+      "zone": "tail_left",
+      "zone_priority": "medium",
+      "waypoint": 233,
+      "drone_position": [
+        35.41,
+        1.9,
+        14.8
+      ],
+      "pass": "top",
+      "aircraft_position": [
+        35.84,
+        1.48
+      ],
+      "box_area": 0.015,
+      "source_image": "IMG_20230413_125958_jpg.rf.d915c2fea360a9a39efa5cbe4f081284.jpg",
+      "annotated_image": "annotated/wp233.jpg",
+      "crop": "crops/defect038_dent.jpg"
+    },
+    {
+      "id": 39,
+      "class": "dent",
+      "confidence": 0.114,
+      "status": "to verify",
+      "severity": "high",
+      "reasons": [
+        "base: dent = medium",
+        "location: engine_right is a high-risk zone (+1)"
+      ],
+      "zone": "engine_right",
+      "zone_priority": "high",
+      "waypoint": 279,
+      "drone_position": [
+        17.0,
+        -6.1,
+        14.8
+      ],
+      "pass": "top",
+      "aircraft_position": [
+        16.91,
+        -5.92
+      ],
+      "box_area": 0.045,
+      "source_image": "IMG_20230513_100808_jpg.rf.0d27d63ffd6055e3dff98993a58490e9.jpg",
+      "annotated_image": "annotated/wp279.jpg",
+      "crop": "crops/defect039_dent.jpg"
+    },
+    {
+      "id": 40,
+      "class": "dent",
+      "confidence": 0.102,
+      "status": "to verify",
+      "severity": "critical",
+      "reasons": [
+        "base: dent = medium",
+        "location: engine_right is a high-risk zone (+1)",
+        "size: large defect (34% of the image) (+1)"
+      ],
+      "zone": "engine_right",
+      "zone_priority": "high",
+      "waypoint": 279,
+      "drone_position": [
+        17.0,
+        -6.1,
+        14.8
+      ],
+      "pass": "top",
+      "aircraft_position": [
+        17.17,
+        -6.06
+      ],
+      "box_area": 0.343,
+      "source_image": "IMG_20230513_100808_jpg.rf.0d27d63ffd6055e3dff98993a58490e9.jpg",
+      "annotated_image": "annotated/wp279.jpg",
+      "crop": "crops/defect040_dent.jpg"
+    },
+    {
+      "id": 41,
+      "class": "dent",
+      "confidence": 0.068,
+      "status": "to verify",
+      "severity": "critical",
+      "reasons": [
+        "base: dent = medium",
+        "location: engine_right is a high-risk zone (+1)",
+        "size: large defect (30% of the image) (+1)"
+      ],
+      "zone": "engine_right",
+      "zone_priority": "high",
+      "waypoint": 279,
+      "drone_position": [
+        17.0,
+        -6.1,
+        14.8
+      ],
+      "pass": "top",
+      "aircraft_position": [
+        16.79,
+        -6.11
+      ],
+      "box_area": 0.296,
+      "source_image": "IMG_20230513_100808_jpg.rf.0d27d63ffd6055e3dff98993a58490e9.jpg",
+      "annotated_image": "annotated/wp279.jpg",
+      "crop": "crops/defect041_dent.jpg"
+    }
+  ]
+}
