@@ -1,0 +1,1749 @@
+{
+  "summary": {
+    "photos_taken": 124,
+    "photos_with_damage_scenario": 15,
+    "defects_found": 41,
+    "by_class": {
+      "corrosion": 8,
+      "crack": 7,
+      "dent": 26
+    },
+    "by_severity": {
+      "critical": 9,
+      "high": 13,
+      "medium": 19,
+      "low": 0
+    },
+    "by_status": {
+      "confirmed": 17,
+      "to verify": 24
+    }
+  },
+  "model": "gemini-3.6-flash",
+  "manual": "FAA AC 43.13-1B",
+  "sections": [
+    {
+      "class": "corrosion",
+      "zone": "wing_left",
+      "severity": "critical",
+      "defects": [
+        {
+          "id": 5,
+          "class": "corrosion",
+          "confidence": 0.596,
+          "status": "confirmed",
+          "severity": "high",
+          "reasons": [
+            "base: corrosion = high"
+          ],
+          "zone": "wing_left",
+          "zone_priority": "medium",
+          "waypoint": 28,
+          "drone_position": [
+            15.46,
+            14.24,
+            3.0
+          ],
+          "pass": "side",
+          "aircraft_position": [
+            17.64,
+            13.51
+          ],
+          "box_area": 0.003,
+          "source_image": "IMG_20230413_124355_jpg.rf.754cf893fb14b0a14fc150530668a259.jpg",
+          "annotated_image": "annotated/wp028.jpg",
+          "crop": "crops/defect005_corrosion.jpg"
+        },
+        {
+          "id": 10,
+          "class": "corrosion",
+          "confidence": 0.191,
+          "status": "to verify",
+          "severity": "high",
+          "reasons": [
+            "base: corrosion = high"
+          ],
+          "zone": "wing_left",
+          "zone_priority": "medium",
+          "waypoint": 31,
+          "drone_position": [
+            16.74,
+            16.95,
+            3.0
+          ],
+          "pass": "side",
+          "aircraft_position": [
+            18.8,
+            15.73
+          ],
+          "box_area": 0.022,
+          "source_image": "20220424_140525_007_jpg.rf.7cfaee0aa98ad0dfc7d762f0b8afb7dd.jpg",
+          "annotated_image": "annotated/wp031.jpg",
+          "crop": "crops/defect010_corrosion.jpg"
+        },
+        {
+          "id": 11,
+          "class": "corrosion",
+          "confidence": 0.076,
+          "status": "to verify",
+          "severity": "high",
+          "reasons": [
+            "base: corrosion = high"
+          ],
+          "zone": "wing_left",
+          "zone_priority": "medium",
+          "waypoint": 31,
+          "drone_position": [
+            16.74,
+            16.95,
+            3.0
+          ],
+          "pass": "side",
+          "aircraft_position": [
+            18.73,
+            15.17
+          ],
+          "box_area": 0.004,
+          "source_image": "20220424_140525_007_jpg.rf.7cfaee0aa98ad0dfc7d762f0b8afb7dd.jpg",
+          "annotated_image": "annotated/wp031.jpg",
+          "crop": "crops/defect011_corrosion.jpg"
+        },
+        {
+          "id": 12,
+          "class": "corrosion",
+          "confidence": 0.063,
+          "status": "to verify",
+          "severity": "high",
+          "reasons": [
+            "base: corrosion = high"
+          ],
+          "zone": "wing_left",
+          "zone_priority": "medium",
+          "waypoint": 31,
+          "drone_position": [
+            16.74,
+            16.95,
+            3.0
+          ],
+          "pass": "side",
+          "aircraft_position": [
+            18.77,
+            14.98
+          ],
+          "box_area": 0.006,
+          "source_image": "20220424_140525_007_jpg.rf.7cfaee0aa98ad0dfc7d762f0b8afb7dd.jpg",
+          "annotated_image": "annotated/wp031.jpg",
+          "crop": "crops/defect012_corrosion.jpg"
+        },
+        {
+          "id": 13,
+          "class": "corrosion",
+          "confidence": 0.058,
+          "status": "to verify",
+          "severity": "high",
+          "reasons": [
+            "base: corrosion = high"
+          ],
+          "zone": "wing_left",
+          "zone_priority": "medium",
+          "waypoint": 31,
+          "drone_position": [
+            16.74,
+            16.95,
+            3.0
+          ],
+          "pass": "side",
+          "aircraft_position": [
+            18.83,
+            14.99
+          ],
+          "box_area": 0.014,
+          "source_image": "20220424_140525_007_jpg.rf.7cfaee0aa98ad0dfc7d762f0b8afb7dd.jpg",
+          "annotated_image": "annotated/wp031.jpg",
+          "crop": "crops/defect013_corrosion.jpg"
+        },
+        {
+          "id": 32,
+          "class": "corrosion",
+          "confidence": 0.746,
+          "status": "confirmed",
+          "severity": "critical",
+          "reasons": [
+            "base: corrosion = high",
+            "size: large defect (24% of the image) (+1)"
+          ],
+          "zone": "wing_left",
+          "zone_priority": "medium",
+          "waypoint": 179,
+          "drone_position": [
+            20.62,
+            9.9,
+            14.8
+          ],
+          "pass": "top",
+          "aircraft_position": [
+            20.63,
+            9.79
+          ],
+          "box_area": 0.238,
+          "source_image": "IMG_20230513_102342_jpg.rf.a31b97813e9fcd8d1efc0fc6d05a6f4e.jpg",
+          "annotated_image": "annotated/wp179.jpg",
+          "crop": "crops/defect032_corrosion.jpg"
+        }
+      ],
+      "references": [
+        {
+          "page": "6-29",
+          "pdf_page": 299,
+          "score": 0.748,
+          "excerpt": "hind skin crevices is frequently a con\ufffetributing factor. If the skin section can be eas\ufffeily removed, this should be accomplished to ensure complete inhibition and treatment. a. Complete mechanical removal of cor\uffferosion products should be practiced when practical. Mechanical cleaning should nor\ufffemally be limited to the use of stiff bristle brushes and similar nonmetallic cleaning tools. b. Any entra"
+        },
+        {
+          "page": "6-26",
+          "pdf_page": 296,
+          "score": 0.747,
+          "excerpt": " used as long as the bristles do not exceed 0.010 inch in di\ufffeameter. After use of this brush the surface should be polished with 60 grit aluminum ox\ufffeide abrasive paper, then with 400 grit alumi\ufffenum oxide paper. Care should be exercised in any cleaning process to avoid breaking the protective film. (c) Steel wool, emery cloth, steel wire brushes (except stainless steel brush) copper alloy brushes, "
+        },
+        {
+          "page": "6-27",
+          "pdf_page": 297,
+          "score": 0.745,
+          "excerpt": "After each application examine the pits and/or corroded area to determine if another applica\ufffetion is required with a 4 to 10 power magnify\ufffeing glass. (Select the power depending on the distance available to make the inspection.) Corrosion still on the area will appear as a powdery crust slightly different in color than the uncorroded base metal. Darkening of area due to shadows and reaction from t"
+        },
+        {
+          "page": "6-31",
+          "pdf_page": 301,
+          "score": 0.744,
+          "excerpt": "nse the solution from the surface with plenty of clean water. (f) Repeat the preceding sequence as necessary until all corrosion products have been removed and the metal is a bright metal\ufffelic color. f. Remove moderate to heavy corrosion by one of the following means. (1) Powered Corrosion Removal. (a) Powered corrosion removal can be accomplished using pneumatic drill motor with either an aluminum"
+        }
+      ],
+      "advice": {
+        "summary": "Drone inspection on an Airbus A320 left wing detected multiple corrosion defects, including a critical high-severity defect (#32) covering 24% of the image along with several unconfirmed high-severity defects. Corrective treatment requires thorough inspection, mechanical or chemical corrosion removal, and application of protective conversion coating.",
+        "actions": [
+          {
+            "step": "Perform chemical corrosion removal on aluminum surfaces using compound MIL-C-38334, or use powered tools (such as a pneumatic drill motor driving an aluminum-oxide-impregnated nylon abrasive wheel, flap brush, or rubber grinding wheel up to 120 grit). Ensure flap brushes/rotary files are used only on aluminum, and avoid steel wool, emery cloth, or non-stainless steel wire brushes.",
+            "reference": "[FAA AC 43.13-1B, Page 6-26, Page 6-27]"
+          },
+          {
+            "step": "Once corrosion is completely removed and the surface is well-rinsed with clean water, immediately apply a chromate conversion coating such as MIL-C-81706 or MIL-C-5541 Alodine 1200.",
+            "reference": "[FAA AC 43.13-1B, Page 6-27]"
+          },
+          {
+            "step": "For specific Airbus A320 wing structural rework limits, allowable skin damage, or structural repairs: Not covered in the indexed manual - refer to the aircraft SRM/AMM.",
+            "reference": "Not covered in the indexed manual - refer to the aircraft SRM/AMM"
+          }
+        ],
+        "verification": "Inspect the corroded areas and pits after each treatment step using a 4 to 10 power magnifying glass to confirm all powdery crust corrosion products have been removed before applying the conversion coating, and visually verify unconfirmed drone findings (#10, #11, #12, #13).",
+        "urgency": "before next flight"
+      },
+      "citations_verified": true,
+      "unverified_pages": []
+    },
+    {
+      "class": "dent",
+      "zone": "engine_right",
+      "severity": "critical",
+      "defects": [
+        {
+          "id": 29,
+          "class": "dent",
+          "confidence": 0.581,
+          "status": "confirmed",
+          "severity": "high",
+          "reasons": [
+            "base: dent = medium",
+            "location: engine_right is a high-risk zone (+1)"
+          ],
+          "zone": "engine_right",
+          "zone_priority": "high",
+          "waypoint": 148,
+          "drone_position": [
+            7.7,
+            -8.73,
+            3.0
+          ],
+          "pass": "side",
+          "aircraft_position": [
+            10.18,
+            -7.14
+          ],
+          "box_area": 0.005,
+          "source_image": "IMG_20230413_130011_jpg.rf.369caee64b3ae9a96f9215595b4a6684.jpg",
+          "annotated_image": "annotated/wp148.jpg",
+          "crop": "crops/defect029_dent.jpg"
+        },
+        {
+          "id": 30,
+          "class": "dent",
+          "confidence": 0.421,
+          "status": "confirmed",
+          "severity": "high",
+          "reasons": [
+            "base: dent = medium",
+            "location: engine_right is a high-risk zone (+1)"
+          ],
+          "zone": "engine_right",
+          "zone_priority": "high",
+          "waypoint": 148,
+          "drone_position": [
+            7.7,
+            -8.73,
+            3.0
+          ],
+          "pass": "side",
+          "aircraft_position": [
+            9.45,
+            -6.96
+          ],
+          "box_area": 0.005,
+          "source_image": "IMG_20230413_130011_jpg.rf.369caee64b3ae9a96f9215595b4a6684.jpg",
+          "annotated_image": "annotated/wp148.jpg",
+          "crop": "crops/defect030_dent.jpg"
+        },
+        {
+          "id": 31,
+          "class": "dent",
+          "confidence": 0.05,
+          "status": "to verify",
+          "severity": "high",
+          "reasons": [
+            "base: dent = medium",
+            "location: engine_right is a high-risk zone (+1)"
+          ],
+          "zone": "engine_right",
+          "zone_priority": "high",
+          "waypoint": 148,
+          "drone_position": [
+            7.7,
+            -8.73,
+            3.0
+          ],
+          "pass": "side",
+          "aircraft_position": [
+            9.41,
+            -6.46
+          ],
+          "box_area": 0.007,
+          "source_image": "IMG_20230413_130011_jpg.rf.369caee64b3ae9a96f9215595b4a6684.jpg",
+          "annotated_image": "annotated/wp148.jpg",
+          "crop": "crops/defect031_dent.jpg"
+        },
+        {
+          "id": 39,
+          "class": "dent",
+          "confidence": 0.114,
+          "status": "to verify",
+          "severity": "high",
+          "reasons": [
+            "base: dent = medium",
+            "location: engine_right is a high-risk zone (+1)"
+          ],
+          "zone": "engine_right",
+          "zone_priority": "high",
+          "waypoint": 279,
+          "drone_position": [
+            17.0,
+            -6.1,
+            14.8
+          ],
+          "pass": "top",
+          "aircraft_position": [
+            16.91,
+            -5.92
+          ],
+          "box_area": 0.045,
+          "source_image": "IMG_20230513_100808_jpg.rf.0d27d63ffd6055e3dff98993a58490e9.jpg",
+          "annotated_image": "annotated/wp279.jpg",
+          "crop": "crops/defect039_dent.jpg"
+        },
+        {
+          "id": 40,
+          "class": "dent",
+          "confidence": 0.102,
+          "status": "to verify",
+          "severity": "critical",
+          "reasons": [
+            "base: dent = medium",
+            "location: engine_right is a high-risk zone (+1)",
+            "size: large defect (34% of the image) (+1)"
+          ],
+          "zone": "engine_right",
+          "zone_priority": "high",
+          "waypoint": 279,
+          "drone_position": [
+            17.0,
+            -6.1,
+            14.8
+          ],
+          "pass": "top",
+          "aircraft_position": [
+            17.17,
+            -6.06
+          ],
+          "box_area": 0.343,
+          "source_image": "IMG_20230513_100808_jpg.rf.0d27d63ffd6055e3dff98993a58490e9.jpg",
+          "annotated_image": "annotated/wp279.jpg",
+          "crop": "crops/defect040_dent.jpg"
+        },
+        {
+          "id": 41,
+          "class": "dent",
+          "confidence": 0.068,
+          "status": "to verify",
+          "severity": "critical",
+          "reasons": [
+            "base: dent = medium",
+            "location: engine_right is a high-risk zone (+1)",
+            "size: large defect (30% of the image) (+1)"
+          ],
+          "zone": "engine_right",
+          "zone_priority": "high",
+          "waypoint": 279,
+          "drone_position": [
+            17.0,
+            -6.1,
+            14.8
+          ],
+          "pass": "top",
+          "aircraft_position": [
+            16.79,
+            -6.11
+          ],
+          "box_area": 0.296,
+          "source_image": "IMG_20230513_100808_jpg.rf.0d27d63ffd6055e3dff98993a58490e9.jpg",
+          "annotated_image": "annotated/wp279.jpg",
+          "crop": "crops/defect041_dent.jpg"
+        }
+      ],
+      "references": [
+        {
+          "page": "4-12",
+          "pdf_page": 152,
+          "score": 0.732,
+          "excerpt": "AC 43.13-1B 9/8/98 (1) The acceptable drill size for rivets may be found in Metallic Materials and Ele\ufffements for Flight Vehicle Structure (MIL-HDBK-5). (2) Avoid drilling oversized holes or otherwise decreasing the effective tensile areas of wing-spar capstrips, wing, fuselage, fin\ufffelongitudinal stringers, or highly-stressed ten\ufffesile members. Make all repairs, or reinforce\ufffements, to such members in"
+        },
+        {
+          "page": "4-11",
+          "pdf_page": 151,
+          "score": 0.723,
+          "excerpt": "e made of very thin sheet metal, and it is possible to restore the strength of the skin without restoring its ri\ufffegidity. All repairs should be made using the same type and thickness of material that was used in the original structure. If the original skin had corrugations or flanges for rigidity, these must be preserved and strengthened. If a flange or corrugation is dented or cracked, the materia"
+        },
+        {
+          "page": "4-12",
+          "pdf_page": 152,
+          "score": 0.722,
+          "excerpt": " carefully drive out the shank. On thin or un\ufffesupported metal skin, support the sheet metal on the inside with a bucking bar. Removal of rivet heads with a cold chisel and hammer is not recommended because skin damage and distorted rivet holes will probably result. In\ufffespect rivet joints adjacent to damaged structure for partial failure by removing one or more rivets to see if holes are elongated o"
+        },
+        {
+          "page": "4-26",
+          "pdf_page": 167,
+          "score": 0.717,
+          "excerpt": "ound tubing, may be repaired by the addition of suitable re\ufffeinforcement. (Acceptable methods of repair are shown in figures 4-13 and 4-14.) These examples deal with types of ribs commonly found in small and medium size aircraft. Re\ufffepair schemes developed by the aircraft manu\ufffefacturer are acceptable, but any other methods of reinforcement are major repairs and require approved data. d. Trailing and"
+        }
+      ],
+      "advice": {
+        "summary": "Multiple high and critical severity dents were identified on the right engine structure of an Airbus A320 by drone inspection, including confirmed defects (#29, #30) and unconfirmed defects (#31, #39, #40, #41). Specific engine component dent limits and repair schemes are not covered in the provided manual excerpts and require reference to the aircraft SRM/AMM.",
+        "actions": [
+          {
+            "step": "Perform a physical inspection and depth measurement of all identified dent defects (#29, #30, #31, #39, #40, #41) on the right engine nacelle/cowl against manufacturer allowable damage limits. Specific engine dent limits are not covered in the indexed manual - refer to the aircraft SRM/AMM.",
+            "reference": "Not covered in the indexed manual - refer to the aircraft SRM/AMM"
+          },
+          {
+            "step": "Inspect adjacent structural joints, skin, and fasteners around damaged areas for partial failure, crack initiation, or structural distortion.",
+            "reference": "[FAA AC 43.13-1B, Page 4-12]"
+          },
+          {
+            "step": "If skin repair or restoration is necessary, perform structural repairs according to FAA-approved manufacturer instructions to restore original skin rigidity, stiffness, and strength.",
+            "reference": "[FAA AC 43.13-1B, Page 4-11]"
+          }
+        ],
+        "verification": "Perform manual direct measurement using straight edges, depth gauges, and NDT/eddy current testing where necessary to verify unconfirmed defects (#31, #39, #40, #41), determine exact dent depths/radii, and check for surface or subsurface cracking.",
+        "urgency": "before next flight"
+      },
+      "citations_verified": true,
+      "unverified_pages": []
+    },
+    {
+      "class": "crack",
+      "zone": "engine_left",
+      "severity": "critical",
+      "defects": [
+        {
+          "id": 3,
+          "class": "crack",
+          "confidence": 0.807,
+          "status": "confirmed",
+          "severity": "critical",
+          "reasons": [
+            "base: crack = high",
+            "location: engine_left is a high-risk zone (+1)",
+            "size: large defect (43% of the image) (+1)"
+          ],
+          "zone": "engine_left",
+          "zone_priority": "high",
+          "waypoint": 23,
+          "drone_position": [
+            13.27,
+            9.8,
+            3.0
+          ],
+          "pass": "side",
+          "aircraft_position": [
+            13.33,
+            6.74
+          ],
+          "box_area": 0.426,
+          "source_image": "IMG_20230512_131458_jpg.rf.5a27a7add3c0b64bf9de3817fd60fba0.jpg",
+          "annotated_image": "annotated/wp023.jpg",
+          "crop": "crops/defect003_crack.jpg"
+        },
+        {
+          "id": 4,
+          "class": "crack",
+          "confidence": 0.552,
+          "status": "confirmed",
+          "severity": "critical",
+          "reasons": [
+            "base: crack = high",
+            "location: engine_left is a high-risk zone (+1)"
+          ],
+          "zone": "engine_left",
+          "zone_priority": "high",
+          "waypoint": 23,
+          "drone_position": [
+            13.27,
+            9.8,
+            3.0
+          ],
+          "pass": "side",
+          "aircraft_position": [
+            13.69,
+            7.15
+          ],
+          "box_area": 0.051,
+          "source_image": "IMG_20230512_131458_jpg.rf.5a27a7add3c0b64bf9de3817fd60fba0.jpg",
+          "annotated_image": "annotated/wp023.jpg",
+          "crop": "crops/defect004_crack.jpg"
+        },
+        {
+          "id": 33,
+          "class": "crack",
+          "confidence": 0.767,
+          "status": "confirmed",
+          "severity": "critical",
+          "reasons": [
+            "base: crack = high",
+            "location: engine_left is a high-risk zone (+1)",
+            "size: large defect (31% of the image) (+1)"
+          ],
+          "zone": "engine_left",
+          "zone_priority": "high",
+          "waypoint": 191,
+          "drone_position": [
+            15.13,
+            5.9,
+            14.8
+          ],
+          "pass": "top",
+          "aircraft_position": [
+            14.86,
+            6.01
+          ],
+          "box_area": 0.308,
+          "source_image": "IMG_20230512_124943_jpg.rf.70e6b09e6a750b7a01a6f58ad60e3a9a.jpg",
+          "annotated_image": "annotated/wp191.jpg",
+          "crop": "crops/defect033_crack.jpg"
+        }
+      ],
+      "references": [
+        {
+          "page": "4-40",
+          "pdf_page": 181,
+          "score": 0.749,
+          "excerpt": "AC 43.13-1B 9/8/98 4-59. REPAIRING CRACKED MEM\ufffeBERS. Acceptable methods of repairing vari\ufffeous types of cracks in structural elements are shown in figures 4-21 through 4-24. The fol\ufffelowing general procedures apply in repairing such defects. a. Drill small holes 3/32 inch (or 1/8 inch) at the extreme ends of the cracks to minimize the possibility of their spreading further. b. Add reinforcement to c"
+        },
+        {
+          "page": "4-59",
+          "pdf_page": 8,
+          "score": 0.74,
+          "excerpt": "9/27/01 AC 43.13-1B CHG 1 CONTENTS (CONTINUED) Paragraph Page 4-59. Repairing Cracked Members......................................................................................................................4-40 Figure 4-20. Example of Intermediate Frame Stringer Splice (Material 2017-T3 AL Alloy).................4-41 Figure 4-21. Typical Methods of Repairing Cracked Leading and Trailing Edges"
+        },
+        {
+          "page": "4-40",
+          "pdf_page": 181,
+          "score": 0.738,
+          "excerpt": "ons leading to cracking. 4-60. STEEL AND ALUMINUM FIT\ufffeTINGS. a. Steel Fittings. Inspect for the follow\ufffeing defects. (1) Fittings are to be free from scratches, vise and nibbler marks, and sharp bends or edges. A careful examination of the fitting with a medium power (at least 10 power) magnifying glass is acceptable as an inspection. (2) When repairing aircraft after an ac\ufffecident or in the course "
+        },
+        {
+          "page": "4-12",
+          "pdf_page": 152,
+          "score": 0.737,
+          "excerpt": " cracks that may appear in the adjoining skin doubler, or in the nut or anchor plate. 4-53. SELECTION OF ALUMINUM FOR REPLACEMENT PARTS. All alumi\ufffenum replacement sheet metal must be identical to the original or properly altered skin. If an\ufffeother alloy is being considered, refer to the in\ufffeformation on the comparative strength proper\ufffeties of aluminum alloys contained in MIL-HDBK-5. a. Temper. The c"
+        }
+      ],
+      "advice": {
+        "summary": "Drone inspection identified multiple critical cracks (defects #3, #4, and #33) on the left engine area of an Airbus A320. General crack mitigation includes stop-drilling crack tips and adding reinforcement, though specific engine structure repair limits require manufacturer technical data.",
+        "actions": [
+          {
+            "step": "Drill small holes 3/32 inch (or 1/8 inch) at the extreme ends of the cracks to minimize further spreading.",
+            "reference": "[FAA AC 43.13-1B, Page 4-40]"
+          },
+          {
+            "step": "Add reinforcement to carry stresses across the damaged portion and to stiffen the joints.",
+            "reference": "[FAA AC 43.13-1B, Page 4-40]"
+          },
+          {
+            "step": "Obtain specific repair limits and procedures for the A320 engine structure from manufacturer instructions.",
+            "reference": "Not covered in the indexed manual - refer to the aircraft SRM/AMM"
+          }
+        ],
+        "verification": "Perform a careful examination of the affected areas using a medium power (at least 10 power) magnifying glass to confirm crack extent and stop-hole placement [FAA AC 43.13-1B, Page 4-40].",
+        "urgency": "before next flight"
+      },
+      "citations_verified": true,
+      "unverified_pages": []
+    },
+    {
+      "class": "corrosion",
+      "zone": "nose",
+      "severity": "critical",
+      "defects": [
+        {
+          "id": 1,
+          "class": "corrosion",
+          "confidence": 0.38,
+          "status": "confirmed",
+          "severity": "critical",
+          "reasons": [
+            "base: corrosion = high",
+            "location: nose is a high-risk zone (+1)"
+          ],
+          "zone": "nose",
+          "zone_priority": "high",
+          "waypoint": 7,
+          "drone_position": [
+            0.47,
+            4.41,
+            3.0
+          ],
+          "pass": "side",
+          "aircraft_position": [
+            1.53,
+            1.25
+          ],
+          "box_area": 0.007,
+          "source_image": "66690_westjetencoreq400damage_270137_jpg.rf.6b48d8093084df37976065c2d80c7656.jpg",
+          "annotated_image": "annotated/wp007.jpg",
+          "crop": "crops/defect001_corrosion.jpg"
+        },
+        {
+          "id": 34,
+          "class": "corrosion",
+          "confidence": 0.074,
+          "status": "to verify",
+          "severity": "critical",
+          "reasons": [
+            "base: corrosion = high",
+            "location: nose is a high-risk zone (+1)"
+          ],
+          "zone": "nose",
+          "zone_priority": "high",
+          "waypoint": 202,
+          "drone_position": [
+            4.41,
+            1.9,
+            14.8
+          ],
+          "pass": "top",
+          "aircraft_position": [
+            4.56,
+            2.52
+          ],
+          "box_area": 0.068,
+          "source_image": "20220424_140525_014_jpg.rf.84adbe9c46688f56c0bccf715ecd97ce.jpg",
+          "annotated_image": "annotated/wp202.jpg",
+          "crop": "crops/defect034_corrosion.jpg"
+        }
+      ],
+      "references": [
+        {
+          "page": "6-26",
+          "pdf_page": 296,
+          "score": 0.738,
+          "excerpt": " used as long as the bristles do not exceed 0.010 inch in di\ufffeameter. After use of this brush the surface should be polished with 60 grit aluminum ox\ufffeide abrasive paper, then with 400 grit alumi\ufffenum oxide paper. Care should be exercised in any cleaning process to avoid breaking the protective film. (c) Steel wool, emery cloth, steel wire brushes (except stainless steel brush) copper alloy brushes, "
+        },
+        {
+          "page": "6-25",
+          "pdf_page": 295,
+          "score": 0.734,
+          "excerpt": "oduce a supplemental protective ox\ufffeide film on the aluminum surface. The ano\ufffedized surface coating offers the alloy a great deal of protection as long as it is not damaged. Once the film is damaged, it can only be par\ufffetially restored by chemical surface treatment. Therefore exercise care to avoid breaking of the protective film, particularly at the edges of the sheet. 6-134. REPAIR OF ALUMINUM ALL"
+        },
+        {
+          "page": "6-27",
+          "pdf_page": 297,
+          "score": 0.734,
+          "excerpt": "After each application examine the pits and/or corroded area to determine if another applica\ufffetion is required with a 4 to 10 power magnify\ufffeing glass. (Select the power depending on the distance available to make the inspection.) Corrosion still on the area will appear as a powdery crust slightly different in color than the uncorroded base metal. Darkening of area due to shadows and reaction from t"
+        },
+        {
+          "page": "6-26",
+          "pdf_page": 296,
+          "score": 0.732,
+          "excerpt": "nk, set and torque the fastener within the working time of the sealant (this is the preferred method). (2) Apply the corrosion preventive compound to the substructure and fastener, set and torque the fastener. (3) Apply a coating of primer to the fastener, and while wet with primer, set and torque the fastener. 6-136. EXAMPLES OF REMOVING CORROSION FROM ALUMINUM AND ALUMINUM ALLOYS. a. Positively "
+        }
+      ],
+      "advice": {
+        "summary": "Corrosion identified on aluminum sheet metal must be evaluated for extent, cleaned, and removed using approved non-powered, powered, or chemical methods while protecting the substrate. Following complete removal, a chromate conversion coating must be applied immediately to restore protection.",
+        "actions": [
+          {
+            "step": "Positively identify the metal as aluminum, clean the rework area, strip paint if required, and determine the extent of corrosion damage.",
+            "reference": "[FAA AC 43.13-1B, Page 6-26]"
+          },
+          {
+            "step": "For light to moderate corrosion, use non-powered removal such as non-metallic abrasive mats (MIL-A-9962), aluminum wool, or stainless steel brushes with bristles under 0.010 inch in diameter (polishing with 60 grit then 400 grit aluminum oxide paper). Do not use steel wool, emery cloth, or copper alloy brushes. Alternatively, use chemical removal compound MIL-C-38334.",
+            "reference": "[FAA AC 43.13-1B, Page 6-26]"
+          },
+          {
+            "step": "For moderate to heavy corrosion, use powered tools such as a pneumatic drill with aluminum-oxide impregnated nylon abrasive wheels, flap brushes, or rubber grinding wheels up to approximately 120 grit.",
+            "reference": "[FAA AC 43.13-1B, Page 6-27]"
+          },
+          {
+            "step": "Rinse the area thoroughly after corrosion removal and immediately apply a chromate conversion coating such as MIL-C-81706 or MIL-C-5541 alodine 1200. If corrosion removal exceeds structural limits, contact a DER or the aircraft manufacturer.",
+            "reference": "[FAA AC 43.13-1B, Page 6-25, Page 6-27]"
+          }
+        ],
+        "verification": "Examine pits and corroded areas after each application using a 4 to 10 power magnifying glass; residual corrosion will appear as a powdery crust slightly different in color than the uncorroded base metal [FAA AC 43.13-1B, Page 6-27]. For specific Airbus A320 structural corrosion limits and verification of unconfirmed defect #34, not covered in the indexed manual - refer to the aircraft SRM/AMM.",
+        "urgency": "before next flight"
+      },
+      "citations_verified": true,
+      "unverified_pages": []
+    },
+    {
+      "class": "crack",
+      "zone": "nose",
+      "severity": "critical",
+      "defects": [
+        {
+          "id": 2,
+          "class": "crack",
+          "confidence": 0.06,
+          "status": "to verify",
+          "severity": "critical",
+          "reasons": [
+            "base: crack = high",
+            "location: nose is a high-risk zone (+1)"
+          ],
+          "zone": "nose",
+          "zone_priority": "high",
+          "waypoint": 7,
+          "drone_position": [
+            0.47,
+            4.41,
+            3.0
+          ],
+          "pass": "side",
+          "aircraft_position": [
+            1.61,
+            2.18
+          ],
+          "box_area": 0.006,
+          "source_image": "66690_westjetencoreq400damage_270137_jpg.rf.6b48d8093084df37976065c2d80c7656.jpg",
+          "annotated_image": "annotated/wp007.jpg",
+          "crop": "crops/defect002_crack.jpg"
+        }
+      ],
+      "references": [
+        {
+          "page": "4-40",
+          "pdf_page": 181,
+          "score": 0.754,
+          "excerpt": "AC 43.13-1B 9/8/98 4-59. REPAIRING CRACKED MEM\ufffeBERS. Acceptable methods of repairing vari\ufffeous types of cracks in structural elements are shown in figures 4-21 through 4-24. The fol\ufffelowing general procedures apply in repairing such defects. a. Drill small holes 3/32 inch (or 1/8 inch) at the extreme ends of the cracks to minimize the possibility of their spreading further. b. Add reinforcement to c"
+        },
+        {
+          "page": "4-12",
+          "pdf_page": 152,
+          "score": 0.739,
+          "excerpt": " cracks that may appear in the adjoining skin doubler, or in the nut or anchor plate. 4-53. SELECTION OF ALUMINUM FOR REPLACEMENT PARTS. All alumi\ufffenum replacement sheet metal must be identical to the original or properly altered skin. If an\ufffeother alloy is being considered, refer to the in\ufffeformation on the comparative strength proper\ufffeties of aluminum alloys contained in MIL-HDBK-5. a. Temper. The c"
+        },
+        {
+          "page": "4-40",
+          "pdf_page": 181,
+          "score": 0.734,
+          "excerpt": "ons leading to cracking. 4-60. STEEL AND ALUMINUM FIT\ufffeTINGS. a. Steel Fittings. Inspect for the follow\ufffeing defects. (1) Fittings are to be free from scratches, vise and nibbler marks, and sharp bends or edges. A careful examination of the fitting with a medium power (at least 10 power) magnifying glass is acceptable as an inspection. (2) When repairing aircraft after an ac\ufffecident or in the course "
+        },
+        {
+          "page": "4-59",
+          "pdf_page": 8,
+          "score": 0.733,
+          "excerpt": "9/27/01 AC 43.13-1B CHG 1 CONTENTS (CONTINUED) Paragraph Page 4-59. Repairing Cracked Members......................................................................................................................4-40 Figure 4-20. Example of Intermediate Frame Stringer Splice (Material 2017-T3 AL Alloy).................4-41 Figure 4-21. Typical Methods of Repairing Cracked Leading and Trailing Edges"
+        }
+      ],
+      "advice": {
+        "summary": "A reported crack on the Airbus A320 nose structure requires physical verification due to the low drone detection confidence (0.06) and high risk location. If confirmed, general procedures require stop-drilling and reinforcement, though specific repair data must be retrieved from the aircraft SRM/AMM.",
+        "actions": [
+          {
+            "step": "Perform a detailed visual inspection of the nose area to verify the crack indication.",
+            "reference": "FAA AC 43.13-1B, Page 4-40"
+          },
+          {
+            "step": "If a crack is confirmed, drill small holes 3/32 inch (or 1/8 inch) at the extreme ends of the crack to minimize further spreading.",
+            "reference": "FAA AC 43.13-1B, Page 4-40"
+          },
+          {
+            "step": "Add reinforcement to carry stresses across the damaged portion and stiffen the joint.",
+            "reference": "FAA AC 43.13-1B, Page 4-40"
+          },
+          {
+            "step": "Consult the Airbus A320 Structural Repair Manual (SRM) for specific structural repair schemes, allowable damage limits, and material specifications for the nose structure.",
+            "reference": "Not covered in the indexed manual - refer to the aircraft SRM/AMM"
+          }
+        ],
+        "verification": "Perform a close visual examination of the suspected nose location using a medium power (at least 10 power) magnifying glass or appropriate non-destructive testing (NDT) to confirm the existence and extent of the crack.",
+        "urgency": "before next flight"
+      },
+      "citations_verified": true,
+      "unverified_pages": []
+    },
+    {
+      "class": "crack",
+      "zone": "wing_left",
+      "severity": "high",
+      "defects": [
+        {
+          "id": 14,
+          "class": "crack",
+          "confidence": 0.671,
+          "status": "confirmed",
+          "severity": "high",
+          "reasons": [
+            "base: crack = high"
+          ],
+          "zone": "wing_left",
+          "zone_priority": "medium",
+          "waypoint": 40,
+          "drone_position": [
+            23.57,
+            20.45,
+            3.0
+          ],
+          "pass": "side",
+          "aircraft_position": [
+            22.08,
+            17.91
+          ],
+          "box_area": 0.02,
+          "source_image": "IMG_20230513_095516_jpg.rf.7b3bc657098e4f646ee8a9cec1718779.jpg",
+          "annotated_image": "annotated/wp040.jpg",
+          "crop": "crops/defect014_crack.jpg"
+        },
+        {
+          "id": 15,
+          "class": "crack",
+          "confidence": 0.056,
+          "status": "to verify",
+          "severity": "high",
+          "reasons": [
+            "base: crack = high"
+          ],
+          "zone": "wing_left",
+          "zone_priority": "medium",
+          "waypoint": 40,
+          "drone_position": [
+            23.57,
+            20.45,
+            3.0
+          ],
+          "pass": "side",
+          "aircraft_position": [
+            22.1,
+            18.04
+          ],
+          "box_area": 0.003,
+          "source_image": "IMG_20230513_095516_jpg.rf.7b3bc657098e4f646ee8a9cec1718779.jpg",
+          "annotated_image": "annotated/wp040.jpg",
+          "crop": "crops/defect015_crack.jpg"
+        }
+      ],
+      "references": [
+        {
+          "page": "4-40",
+          "pdf_page": 181,
+          "score": 0.75,
+          "excerpt": "AC 43.13-1B 9/8/98 4-59. REPAIRING CRACKED MEM\ufffeBERS. Acceptable methods of repairing vari\ufffeous types of cracks in structural elements are shown in figures 4-21 through 4-24. The fol\ufffelowing general procedures apply in repairing such defects. a. Drill small holes 3/32 inch (or 1/8 inch) at the extreme ends of the cracks to minimize the possibility of their spreading further. b. Add reinforcement to c"
+        },
+        {
+          "page": "4-59",
+          "pdf_page": 8,
+          "score": 0.74,
+          "excerpt": "9/27/01 AC 43.13-1B CHG 1 CONTENTS (CONTINUED) Paragraph Page 4-59. Repairing Cracked Members......................................................................................................................4-40 Figure 4-20. Example of Intermediate Frame Stringer Splice (Material 2017-T3 AL Alloy).................4-41 Figure 4-21. Typical Methods of Repairing Cracked Leading and Trailing Edges"
+        },
+        {
+          "page": "4-40",
+          "pdf_page": 181,
+          "score": 0.739,
+          "excerpt": "ons leading to cracking. 4-60. STEEL AND ALUMINUM FIT\ufffeTINGS. a. Steel Fittings. Inspect for the follow\ufffeing defects. (1) Fittings are to be free from scratches, vise and nibbler marks, and sharp bends or edges. A careful examination of the fitting with a medium power (at least 10 power) magnifying glass is acceptable as an inspection. (2) When repairing aircraft after an ac\ufffecident or in the course "
+        },
+        {
+          "page": "4-12",
+          "pdf_page": 152,
+          "score": 0.735,
+          "excerpt": " cracks that may appear in the adjoining skin doubler, or in the nut or anchor plate. 4-53. SELECTION OF ALUMINUM FOR REPLACEMENT PARTS. All alumi\ufffenum replacement sheet metal must be identical to the original or properly altered skin. If an\ufffeother alloy is being considered, refer to the in\ufffeformation on the comparative strength proper\ufffeties of aluminum alloys contained in MIL-HDBK-5. a. Temper. The c"
+        }
+      ],
+      "advice": {
+        "summary": "Drone inspection detected a confirmed high-severity crack (defect #14) and an unconfirmed potential crack (defect #15) on the left wing of an Airbus A320. Proper verification, stop-drilling, and reinforcement are required to prevent crack growth.",
+        "actions": [
+          {
+            "step": "Drill small holes 3/32 inch (or 1/8 inch) at the extreme ends of the crack to minimize the possibility of spreading further.",
+            "reference": "[FAA AC 43.13-1B, Page 4-40]"
+          },
+          {
+            "step": "Add reinforcement to carry stresses across the damaged portion and stiffen the joints.",
+            "reference": "[FAA AC 43.13-1B, Page 4-40]"
+          },
+          {
+            "step": "Obtain specific Airbus A320 left wing structural repair schemes and structural limits, as specific aircraft skin repairs are Not covered in the indexed manual - refer to the aircraft SRM/AMM.",
+            "reference": "Not covered in the indexed manual - refer to the aircraft SRM/AMM"
+          }
+        ],
+        "verification": "Perform a detailed physical inspection of defect #15 using at least a 10-power magnifying glass [FAA AC 43.13-1B, Page 4-40] or appropriate NDT methods specified in the aircraft maintenance documentation to confirm or rule out cracking.",
+        "urgency": "before next flight"
+      },
+      "citations_verified": true,
+      "unverified_pages": []
+    },
+    {
+      "class": "crack",
+      "zone": "tail_left",
+      "severity": "high",
+      "defects": [
+        {
+          "id": 16,
+          "class": "crack",
+          "confidence": 0.828,
+          "status": "confirmed",
+          "severity": "high",
+          "reasons": [
+            "base: crack = high"
+          ],
+          "zone": "tail_left",
+          "zone_priority": "medium",
+          "waypoint": 73,
+          "drone_position": [
+            37.81,
+            8.42,
+            3.0
+          ],
+          "pass": "side",
+          "aircraft_position": [
+            35.71,
+            6.03
+          ],
+          "box_area": 0.062,
+          "source_image": "IMG_20230513_100134_jpg.rf.6fadeec744d65de3a64fa110afdb0b6b.jpg",
+          "annotated_image": "annotated/wp073.jpg",
+          "crop": "crops/defect016_crack.jpg"
+        }
+      ],
+      "references": [
+        {
+          "page": "4-40",
+          "pdf_page": 181,
+          "score": 0.751,
+          "excerpt": "AC 43.13-1B 9/8/98 4-59. REPAIRING CRACKED MEM\ufffeBERS. Acceptable methods of repairing vari\ufffeous types of cracks in structural elements are shown in figures 4-21 through 4-24. The fol\ufffelowing general procedures apply in repairing such defects. a. Drill small holes 3/32 inch (or 1/8 inch) at the extreme ends of the cracks to minimize the possibility of their spreading further. b. Add reinforcement to c"
+        },
+        {
+          "page": "4-59",
+          "pdf_page": 8,
+          "score": 0.743,
+          "excerpt": "9/27/01 AC 43.13-1B CHG 1 CONTENTS (CONTINUED) Paragraph Page 4-59. Repairing Cracked Members......................................................................................................................4-40 Figure 4-20. Example of Intermediate Frame Stringer Splice (Material 2017-T3 AL Alloy).................4-41 Figure 4-21. Typical Methods of Repairing Cracked Leading and Trailing Edges"
+        },
+        {
+          "page": "4-40",
+          "pdf_page": 181,
+          "score": 0.741,
+          "excerpt": "ons leading to cracking. 4-60. STEEL AND ALUMINUM FIT\ufffeTINGS. a. Steel Fittings. Inspect for the follow\ufffeing defects. (1) Fittings are to be free from scratches, vise and nibbler marks, and sharp bends or edges. A careful examination of the fitting with a medium power (at least 10 power) magnifying glass is acceptable as an inspection. (2) When repairing aircraft after an ac\ufffecident or in the course "
+        },
+        {
+          "page": "4-12",
+          "pdf_page": 152,
+          "score": 0.736,
+          "excerpt": " cracks that may appear in the adjoining skin doubler, or in the nut or anchor plate. 4-53. SELECTION OF ALUMINUM FOR REPLACEMENT PARTS. All alumi\ufffenum replacement sheet metal must be identical to the original or properly altered skin. If an\ufffeother alloy is being considered, refer to the in\ufffeformation on the comparative strength proper\ufffeties of aluminum alloys contained in MIL-HDBK-5. a. Temper. The c"
+        }
+      ],
+      "advice": {
+        "summary": "A high-severity crack was detected on the left tail structure during drone inspection. General AC 43.13-1B procedures specify stop-drilling crack ends and adding reinforcement, though specific Airbus A320 structural repair limits are not covered in the indexed manual - refer to the aircraft SRM/AMM.",
+        "actions": [
+          {
+            "step": "Drill small holes 3/32 inch (or 1/8 inch) at the extreme ends of the cracks to minimize the possibility of their spreading further.",
+            "reference": "[FAA AC 43.13-1B, Page 4-40]"
+          },
+          {
+            "step": "Add reinforcement to carry the stresses across the damaged portion and to stiffen the joints.",
+            "reference": "[FAA AC 43.13-1B, Page 4-40]"
+          },
+          {
+            "step": "Verify specific structural repair data, allowable crack limits, and material specs for the Airbus A320 tail structure.",
+            "reference": "Not covered in the indexed manual - refer to the aircraft SRM/AMM"
+          }
+        ],
+        "verification": "Perform a careful examination of the area using a medium power (at least 10 power) magnifying glass [FAA AC 43.13-1B, Page 4-40]. For detailed non-destructive testing guidelines on the A320 tail structure, refer to the aircraft SRM/AMM.",
+        "urgency": "before next flight"
+      },
+      "citations_verified": true,
+      "unverified_pages": []
+    },
+    {
+      "class": "dent",
+      "zone": "engine_left",
+      "severity": "high",
+      "defects": [
+        {
+          "id": 35,
+          "class": "dent",
+          "confidence": 0.698,
+          "status": "confirmed",
+          "severity": "high",
+          "reasons": [
+            "base: dent = medium",
+            "location: engine_left is a high-risk zone (+1)"
+          ],
+          "zone": "engine_left",
+          "zone_priority": "high",
+          "waypoint": 213,
+          "drone_position": [
+            15.41,
+            1.9,
+            14.8
+          ],
+          "pass": "top",
+          "aircraft_position": [
+            15.59,
+            2.15
+          ],
+          "box_area": 0.147,
+          "source_image": "IMG_20230513_103117_jpg.rf.c1d42081267d49c919b9f14a4d234443.jpg",
+          "annotated_image": "annotated/wp213.jpg",
+          "crop": "crops/defect035_dent.jpg"
+        }
+      ],
+      "references": [
+        {
+          "page": "4-12",
+          "pdf_page": 152,
+          "score": 0.73,
+          "excerpt": "AC 43.13-1B 9/8/98 (1) The acceptable drill size for rivets may be found in Metallic Materials and Ele\ufffements for Flight Vehicle Structure (MIL-HDBK-5). (2) Avoid drilling oversized holes or otherwise decreasing the effective tensile areas of wing-spar capstrips, wing, fuselage, fin\ufffelongitudinal stringers, or highly-stressed ten\ufffesile members. Make all repairs, or reinforce\ufffements, to such members in"
+        },
+        {
+          "page": "4-11",
+          "pdf_page": 151,
+          "score": 0.722,
+          "excerpt": "e made of very thin sheet metal, and it is possible to restore the strength of the skin without restoring its ri\ufffegidity. All repairs should be made using the same type and thickness of material that was used in the original structure. If the original skin had corrugations or flanges for rigidity, these must be preserved and strengthened. If a flange or corrugation is dented or cracked, the materia"
+        },
+        {
+          "page": "4-12",
+          "pdf_page": 152,
+          "score": 0.716,
+          "excerpt": " carefully drive out the shank. On thin or un\ufffesupported metal skin, support the sheet metal on the inside with a bucking bar. Removal of rivet heads with a cold chisel and hammer is not recommended because skin damage and distorted rivet holes will probably result. In\ufffespect rivet joints adjacent to damaged structure for partial failure by removing one or more rivets to see if holes are elongated o"
+        },
+        {
+          "page": "4-66",
+          "pdf_page": 206,
+          "score": 0.715,
+          "excerpt": "AC 43.13-1B CHG 1 9/27/01 FIGURE 4-35. Members dented in a bay (repairs by welded sleeve). Page 4-66 Par 4-95"
+        }
+      ],
+      "advice": {
+        "summary": "A high-severity dent was identified on the left engine of the Airbus A320 during a drone inspection. Specific allowable damage limits and repair procedures for this engine structure are not covered in the indexed manual - refer to the aircraft SRM/AMM.",
+        "actions": [
+          {
+            "step": "Perform a detailed physical inspection of the left engine dent to check for loss of skin rigidity, stiffness, or structural cracking.",
+            "reference": "[FAA AC 43.13-1B, Page 4-11]"
+          },
+          {
+            "step": "If the skin is dented, ensure any proposed repair restores its original rigidity, stiffness, and strength.",
+            "reference": "[FAA AC 43.13-1B, Page 4-11]"
+          },
+          {
+            "step": "Accomplish extensive repairs to damaged monocoque-type stressed skin in accordance with FAA-approved manufacturer instructions. Not covered in the indexed manual - refer to the aircraft SRM/AMM.",
+            "reference": "[FAA AC 43.13-1B, Page 4-11]"
+          }
+        ],
+        "verification": "Perform a visual and dimensional inspection using a straight edge or depth gauge to measure the dent depth and evaluate surrounding skin rigidity against the allowable damage limits in the Airbus A320 SRM/AMM.",
+        "urgency": "before next flight"
+      },
+      "citations_verified": true,
+      "unverified_pages": []
+    },
+    {
+      "class": "dent",
+      "zone": "tail_right",
+      "severity": "medium",
+      "defects": [
+        {
+          "id": 19,
+          "class": "dent",
+          "confidence": 0.695,
+          "status": "confirmed",
+          "severity": "medium",
+          "reasons": [
+            "base: dent = medium"
+          ],
+          "zone": "tail_right",
+          "zone_priority": "medium",
+          "waypoint": 94,
+          "drone_position": [
+            36.11,
+            -9.18,
+            3.0
+          ],
+          "pass": "side",
+          "aircraft_position": [
+            35.55,
+            -6.22
+          ],
+          "box_area": 0.032,
+          "source_image": "IMG_20230413_130147_jpg.rf.52b355557d4c326a6f6d5fb1affb7983.jpg",
+          "annotated_image": "annotated/wp094.jpg",
+          "crop": "crops/defect019_dent.jpg"
+        },
+        {
+          "id": 20,
+          "class": "dent",
+          "confidence": 0.434,
+          "status": "confirmed",
+          "severity": "medium",
+          "reasons": [
+            "base: dent = medium"
+          ],
+          "zone": "tail_right",
+          "zone_priority": "medium",
+          "waypoint": 94,
+          "drone_position": [
+            36.11,
+            -9.18,
+            3.0
+          ],
+          "pass": "side",
+          "aircraft_position": [
+            35.36,
+            -5.97
+          ],
+          "box_area": 0.002,
+          "source_image": "IMG_20230413_130147_jpg.rf.52b355557d4c326a6f6d5fb1affb7983.jpg",
+          "annotated_image": "annotated/wp094.jpg",
+          "crop": "crops/defect020_dent.jpg"
+        },
+        {
+          "id": 21,
+          "class": "dent",
+          "confidence": 0.377,
+          "status": "confirmed",
+          "severity": "medium",
+          "reasons": [
+            "base: dent = medium"
+          ],
+          "zone": "tail_right",
+          "zone_priority": "medium",
+          "waypoint": 94,
+          "drone_position": [
+            36.11,
+            -9.18,
+            3.0
+          ],
+          "pass": "side",
+          "aircraft_position": [
+            35.14,
+            -5.88
+          ],
+          "box_area": 0.025,
+          "source_image": "IMG_20230413_130147_jpg.rf.52b355557d4c326a6f6d5fb1affb7983.jpg",
+          "annotated_image": "annotated/wp094.jpg",
+          "crop": "crops/defect021_dent.jpg"
+        },
+        {
+          "id": 22,
+          "class": "dent",
+          "confidence": 0.249,
+          "status": "to verify",
+          "severity": "medium",
+          "reasons": [
+            "base: dent = medium"
+          ],
+          "zone": "tail_right",
+          "zone_priority": "medium",
+          "waypoint": 94,
+          "drone_position": [
+            36.11,
+            -9.18,
+            3.0
+          ],
+          "pass": "side",
+          "aircraft_position": [
+            35.2,
+            -5.87
+          ],
+          "box_area": 0.004,
+          "source_image": "IMG_20230413_130147_jpg.rf.52b355557d4c326a6f6d5fb1affb7983.jpg",
+          "annotated_image": "annotated/wp094.jpg",
+          "crop": "crops/defect022_dent.jpg"
+        },
+        {
+          "id": 23,
+          "class": "dent",
+          "confidence": 0.157,
+          "status": "to verify",
+          "severity": "medium",
+          "reasons": [
+            "base: dent = medium"
+          ],
+          "zone": "tail_right",
+          "zone_priority": "medium",
+          "waypoint": 94,
+          "drone_position": [
+            36.11,
+            -9.18,
+            3.0
+          ],
+          "pass": "side",
+          "aircraft_position": [
+            35.08,
+            -5.95
+          ],
+          "box_area": 0.003,
+          "source_image": "IMG_20230413_130147_jpg.rf.52b355557d4c326a6f6d5fb1affb7983.jpg",
+          "annotated_image": "annotated/wp094.jpg",
+          "crop": "crops/defect023_dent.jpg"
+        },
+        {
+          "id": 24,
+          "class": "dent",
+          "confidence": 0.134,
+          "status": "to verify",
+          "severity": "medium",
+          "reasons": [
+            "base: dent = medium"
+          ],
+          "zone": "tail_right",
+          "zone_priority": "medium",
+          "waypoint": 94,
+          "drone_position": [
+            36.11,
+            -9.18,
+            3.0
+          ],
+          "pass": "side",
+          "aircraft_position": [
+            35.33,
+            -6.51
+          ],
+          "box_area": 0.002,
+          "source_image": "IMG_20230413_130147_jpg.rf.52b355557d4c326a6f6d5fb1affb7983.jpg",
+          "annotated_image": "annotated/wp094.jpg",
+          "crop": "crops/defect024_dent.jpg"
+        },
+        {
+          "id": 25,
+          "class": "dent",
+          "confidence": 0.09,
+          "status": "to verify",
+          "severity": "medium",
+          "reasons": [
+            "base: dent = medium"
+          ],
+          "zone": "tail_right",
+          "zone_priority": "medium",
+          "waypoint": 94,
+          "drone_position": [
+            36.11,
+            -9.18,
+            3.0
+          ],
+          "pass": "side",
+          "aircraft_position": [
+            35.1,
+            -6.03
+          ],
+          "box_area": 0.005,
+          "source_image": "IMG_20230413_130147_jpg.rf.52b355557d4c326a6f6d5fb1affb7983.jpg",
+          "annotated_image": "annotated/wp094.jpg",
+          "crop": "crops/defect025_dent.jpg"
+        },
+        {
+          "id": 26,
+          "class": "dent",
+          "confidence": 0.071,
+          "status": "to verify",
+          "severity": "medium",
+          "reasons": [
+            "base: dent = medium"
+          ],
+          "zone": "tail_right",
+          "zone_priority": "medium",
+          "waypoint": 94,
+          "drone_position": [
+            36.11,
+            -9.18,
+            3.0
+          ],
+          "pass": "side",
+          "aircraft_position": [
+            35.07,
+            -5.95
+          ],
+          "box_area": 0.001,
+          "source_image": "IMG_20230413_130147_jpg.rf.52b355557d4c326a6f6d5fb1affb7983.jpg",
+          "annotated_image": "annotated/wp094.jpg",
+          "crop": "crops/defect026_dent.jpg"
+        },
+        {
+          "id": 27,
+          "class": "dent",
+          "confidence": 0.051,
+          "status": "to verify",
+          "severity": "medium",
+          "reasons": [
+            "base: dent = medium"
+          ],
+          "zone": "tail_right",
+          "zone_priority": "medium",
+          "waypoint": 94,
+          "drone_position": [
+            36.11,
+            -9.18,
+            3.0
+          ],
+          "pass": "side",
+          "aircraft_position": [
+            35.24,
+            -5.8
+          ],
+          "box_area": 0.002,
+          "source_image": "IMG_20230413_130147_jpg.rf.52b355557d4c326a6f6d5fb1affb7983.jpg",
+          "annotated_image": "annotated/wp094.jpg",
+          "crop": "crops/defect027_dent.jpg"
+        },
+        {
+          "id": 28,
+          "class": "dent",
+          "confidence": 0.051,
+          "status": "to verify",
+          "severity": "medium",
+          "reasons": [
+            "base: dent = medium"
+          ],
+          "zone": "tail_right",
+          "zone_priority": "medium",
+          "waypoint": 94,
+          "drone_position": [
+            36.11,
+            -9.18,
+            3.0
+          ],
+          "pass": "side",
+          "aircraft_position": [
+            35.57,
+            -6.22
+          ],
+          "box_area": 0.016,
+          "source_image": "IMG_20230413_130147_jpg.rf.52b355557d4c326a6f6d5fb1affb7983.jpg",
+          "annotated_image": "annotated/wp094.jpg",
+          "crop": "crops/defect028_dent.jpg"
+        }
+      ],
+      "references": [
+        {
+          "page": "4-12",
+          "pdf_page": 152,
+          "score": 0.719,
+          "excerpt": "AC 43.13-1B 9/8/98 (1) The acceptable drill size for rivets may be found in Metallic Materials and Ele\ufffements for Flight Vehicle Structure (MIL-HDBK-5). (2) Avoid drilling oversized holes or otherwise decreasing the effective tensile areas of wing-spar capstrips, wing, fuselage, fin\ufffelongitudinal stringers, or highly-stressed ten\ufffesile members. Make all repairs, or reinforce\ufffements, to such members in"
+        },
+        {
+          "page": "4-26",
+          "pdf_page": 167,
+          "score": 0.716,
+          "excerpt": "ound tubing, may be repaired by the addition of suitable re\ufffeinforcement. (Acceptable methods of repair are shown in figures 4-13 and 4-14.) These examples deal with types of ribs commonly found in small and medium size aircraft. Re\ufffepair schemes developed by the aircraft manu\ufffefacturer are acceptable, but any other methods of reinforcement are major repairs and require approved data. d. Trailing and"
+        },
+        {
+          "page": "4-11",
+          "pdf_page": 151,
+          "score": 0.712,
+          "excerpt": "e made of very thin sheet metal, and it is possible to restore the strength of the skin without restoring its ri\ufffegidity. All repairs should be made using the same type and thickness of material that was used in the original structure. If the original skin had corrugations or flanges for rigidity, these must be preserved and strengthened. If a flange or corrugation is dented or cracked, the materia"
+        },
+        {
+          "page": "4-12",
+          "pdf_page": 152,
+          "score": 0.709,
+          "excerpt": " carefully drive out the shank. On thin or un\ufffesupported metal skin, support the sheet metal on the inside with a bucking bar. Removal of rivet heads with a cold chisel and hammer is not recommended because skin damage and distorted rivet holes will probably result. In\ufffespect rivet joints adjacent to damaged structure for partial failure by removing one or more rivets to see if holes are elongated o"
+        }
+      ],
+      "advice": {
+        "summary": "Drone inspection detected multiple medium-severity dents on the right tail section of the Airbus A320. Specific allowable dent limits and repair schemes for this aircraft component are not covered in the indexed manual - refer to the aircraft SRM/AMM.",
+        "actions": [
+          {
+            "step": "Inspect dented skin areas to evaluate if rigidity, stiffness, and strength are compromised, especially around flanges or stiffeners.",
+            "reference": "[FAA AC 43.13-1B, Page 4-11]"
+          },
+          {
+            "step": "Ensure extensive repairs on monocoque aluminum alloy structures are carried out in accordance with FAA-approved manufacturer instructions.",
+            "reference": "[FAA AC 43.13-1B, Page 4-11]"
+          },
+          {
+            "step": "Consult the Airbus A320 Structural Repair Manual (SRM) for allowable dent depth limits, spacing requirements, and specific repair procedures.",
+            "reference": "Not covered in the indexed manual - refer to the aircraft SRM/AMM"
+          }
+        ],
+        "verification": "Perform a physical visual and tactile measurement of defects #19 through #28 to determine dent depth, check surrounding skin and rivets for cracks or distortion, and compare findings against SRM allowable damage charts.",
+        "urgency": "before next flight"
+      },
+      "citations_verified": true,
+      "unverified_pages": []
+    },
+    {
+      "class": "dent",
+      "zone": "tail_left",
+      "severity": "medium",
+      "defects": [
+        {
+          "id": 17,
+          "class": "dent",
+          "confidence": 0.597,
+          "status": "confirmed",
+          "severity": "medium",
+          "reasons": [
+            "base: dent = medium"
+          ],
+          "zone": "tail_left",
+          "zone_priority": "medium",
+          "waypoint": 82,
+          "drone_position": [
+            40.6,
+            0.55,
+            3.0
+          ],
+          "pass": "side",
+          "aircraft_position": [
+            36.95,
+            0.31
+          ],
+          "box_area": 0.017,
+          "source_image": "IMG_20230512_130225_jpg.rf.7f248b6848bffad0cf13cb9210647310.jpg",
+          "annotated_image": "annotated/wp082.jpg",
+          "crop": "crops/defect017_dent.jpg"
+        },
+        {
+          "id": 18,
+          "class": "dent",
+          "confidence": 0.465,
+          "status": "confirmed",
+          "severity": "medium",
+          "reasons": [
+            "base: dent = medium"
+          ],
+          "zone": "tail_left",
+          "zone_priority": "medium",
+          "waypoint": 82,
+          "drone_position": [
+            40.6,
+            0.55,
+            3.0
+          ],
+          "pass": "side",
+          "aircraft_position": [
+            37.34,
+            0.63
+          ],
+          "box_area": 0.126,
+          "source_image": "IMG_20230512_130225_jpg.rf.7f248b6848bffad0cf13cb9210647310.jpg",
+          "annotated_image": "annotated/wp082.jpg",
+          "crop": "crops/defect018_dent.jpg"
+        },
+        {
+          "id": 36,
+          "class": "dent",
+          "confidence": 0.138,
+          "status": "to verify",
+          "severity": "medium",
+          "reasons": [
+            "base: dent = medium"
+          ],
+          "zone": "tail_left",
+          "zone_priority": "medium",
+          "waypoint": 233,
+          "drone_position": [
+            35.41,
+            1.9,
+            14.8
+          ],
+          "pass": "top",
+          "aircraft_position": [
+            35.85,
+            1.22
+          ],
+          "box_area": 0.005,
+          "source_image": "IMG_20230413_125958_jpg.rf.d915c2fea360a9a39efa5cbe4f081284.jpg",
+          "annotated_image": "annotated/wp233.jpg",
+          "crop": "crops/defect036_dent.jpg"
+        },
+        {
+          "id": 37,
+          "class": "dent",
+          "confidence": 0.111,
+          "status": "to verify",
+          "severity": "medium",
+          "reasons": [
+            "base: dent = medium"
+          ],
+          "zone": "tail_left",
+          "zone_priority": "medium",
+          "waypoint": 233,
+          "drone_position": [
+            35.41,
+            1.9,
+            14.8
+          ],
+          "pass": "top",
+          "aircraft_position": [
+            35.81,
+            1.74
+          ],
+          "box_area": 0.006,
+          "source_image": "IMG_20230413_125958_jpg.rf.d915c2fea360a9a39efa5cbe4f081284.jpg",
+          "annotated_image": "annotated/wp233.jpg",
+          "crop": "crops/defect037_dent.jpg"
+        },
+        {
+          "id": 38,
+          "class": "dent",
+          "confidence": 0.064,
+          "status": "to verify",
+          "severity": "medium",
+          "reasons": [
+            "base: dent = medium"
+          ],
+          "zone": "tail_left",
+          "zone_priority": "medium",
+          "waypoint": 233,
+          "drone_position": [
+            35.41,
+            1.9,
+            14.8
+          ],
+          "pass": "top",
+          "aircraft_position": [
+            35.84,
+            1.48
+          ],
+          "box_area": 0.015,
+          "source_image": "IMG_20230413_125958_jpg.rf.d915c2fea360a9a39efa5cbe4f081284.jpg",
+          "annotated_image": "annotated/wp233.jpg",
+          "crop": "crops/defect038_dent.jpg"
+        }
+      ],
+      "references": [
+        {
+          "page": "4-12",
+          "pdf_page": 152,
+          "score": 0.717,
+          "excerpt": "AC 43.13-1B 9/8/98 (1) The acceptable drill size for rivets may be found in Metallic Materials and Ele\ufffements for Flight Vehicle Structure (MIL-HDBK-5). (2) Avoid drilling oversized holes or otherwise decreasing the effective tensile areas of wing-spar capstrips, wing, fuselage, fin\ufffelongitudinal stringers, or highly-stressed ten\ufffesile members. Make all repairs, or reinforce\ufffements, to such members in"
+        },
+        {
+          "page": "4-26",
+          "pdf_page": 167,
+          "score": 0.713,
+          "excerpt": "ound tubing, may be repaired by the addition of suitable re\ufffeinforcement. (Acceptable methods of repair are shown in figures 4-13 and 4-14.) These examples deal with types of ribs commonly found in small and medium size aircraft. Re\ufffepair schemes developed by the aircraft manu\ufffefacturer are acceptable, but any other methods of reinforcement are major repairs and require approved data. d. Trailing and"
+        },
+        {
+          "page": "6-21",
+          "pdf_page": 291,
+          "score": 0.706,
+          "excerpt": "be accomplished as follows: a. Remove rough edges and all corrosion from the damaged area. All dish-outs should be elliptically shaped with the major axis run\ufffening spanwise on wings and horizontal stabi\ufffelizers, longitudinally on fuselages, and verti\ufffecally on vertical stabilizers. (Select the proper abrasive for fairing operations from table 6-1.) b. In critical and highly stressed areas, all pits "
+        },
+        {
+          "page": "4-66",
+          "pdf_page": 206,
+          "score": 0.705,
+          "excerpt": "AC 43.13-1B CHG 1 9/27/01 FIGURE 4-35. Members dented in a bay (repairs by welded sleeve). Page 4-66 Par 4-95"
+        }
+      ],
+      "advice": {
+        "summary": "Drone inspection identified multiple dents on the left tail structure of an Airbus A320. Specific allowable damage limits and repair procedures for Airbus A320 tail skin and structure are not covered in the indexed manual - refer to the aircraft SRM/AMM.",
+        "actions": [
+          {
+            "step": "Perform a physical inspection to measure and evaluate defects #17, #18, #36, #37, and #38 against aircraft structural allowable damage limits.",
+            "reference": "Not covered in the indexed manual - refer to the aircraft SRM/AMM"
+          },
+          {
+            "step": "If blending/fairing operations are conducted on vertical stabilizer structure, ensure dish-outs are elliptically shaped with the major axis running vertically.",
+            "reference": "[FAA AC 43.13-1B, Page 6-21]"
+          },
+          {
+            "step": "If extensive metal skin replacement is required, replace the panel from one structural member to the next, duplicating the manufactured seam rivet size and pattern.",
+            "reference": "[FAA AC 43.13-1B, Page 4-26]"
+          }
+        ],
+        "verification": "Perform visual and dimensional inspection of defects #17 and #18, and physically verify unconfirmed defects #36, #37, and #38 on the left tail to measure dent depth, width, and proximity to structural members.",
+        "urgency": "before next flight"
+      },
+      "citations_verified": true,
+      "unverified_pages": []
+    },
+    {
+      "class": "dent",
+      "zone": "wing_left",
+      "severity": "medium",
+      "defects": [
+        {
+          "id": 6,
+          "class": "dent",
+          "confidence": 0.484,
+          "status": "confirmed",
+          "severity": "medium",
+          "reasons": [
+            "base: dent = medium"
+          ],
+          "zone": "wing_left",
+          "zone_priority": "medium",
+          "waypoint": 28,
+          "drone_position": [
+            15.46,
+            14.24,
+            3.0
+          ],
+          "pass": "side",
+          "aircraft_position": [
+            18.2,
+            13.65
+          ],
+          "box_area": 0.002,
+          "source_image": "IMG_20230413_124355_jpg.rf.754cf893fb14b0a14fc150530668a259.jpg",
+          "annotated_image": "annotated/wp028.jpg",
+          "crop": "crops/defect006_dent.jpg"
+        },
+        {
+          "id": 7,
+          "class": "dent",
+          "confidence": 0.124,
+          "status": "to verify",
+          "severity": "medium",
+          "reasons": [
+            "base: dent = medium"
+          ],
+          "zone": "wing_left",
+          "zone_priority": "medium",
+          "waypoint": 28,
+          "drone_position": [
+            15.46,
+            14.24,
+            3.0
+          ],
+          "pass": "side",
+          "aircraft_position": [
+            18.38,
+            13.17
+          ],
+          "box_area": 0.002,
+          "source_image": "IMG_20230413_124355_jpg.rf.754cf893fb14b0a14fc150530668a259.jpg",
+          "annotated_image": "annotated/wp028.jpg",
+          "crop": "crops/defect007_dent.jpg"
+        },
+        {
+          "id": 8,
+          "class": "dent",
+          "confidence": 0.065,
+          "status": "to verify",
+          "severity": "medium",
+          "reasons": [
+            "base: dent = medium"
+          ],
+          "zone": "wing_left",
+          "zone_priority": "medium",
+          "waypoint": 28,
+          "drone_position": [
+            15.46,
+            14.24,
+            3.0
+          ],
+          "pass": "side",
+          "aircraft_position": [
+            18.36,
+            12.69
+          ],
+          "box_area": 0.003,
+          "source_image": "IMG_20230413_124355_jpg.rf.754cf893fb14b0a14fc150530668a259.jpg",
+          "annotated_image": "annotated/wp028.jpg",
+          "crop": "crops/defect008_dent.jpg"
+        },
+        {
+          "id": 9,
+          "class": "dent",
+          "confidence": 0.061,
+          "status": "to verify",
+          "severity": "medium",
+          "reasons": [
+            "base: dent = medium"
+          ],
+          "zone": "wing_left",
+          "zone_priority": "medium",
+          "waypoint": 28,
+          "drone_position": [
+            15.46,
+            14.24,
+            3.0
+          ],
+          "pass": "side",
+          "aircraft_position": [
+            18.18,
+            13.59
+          ],
+          "box_area": 0.006,
+          "source_image": "IMG_20230413_124355_jpg.rf.754cf893fb14b0a14fc150530668a259.jpg",
+          "annotated_image": "annotated/wp028.jpg",
+          "crop": "crops/defect009_dent.jpg"
+        }
+      ],
+      "references": [
+        {
+          "page": "4-66",
+          "pdf_page": 206,
+          "score": 0.722,
+          "excerpt": "AC 43.13-1B CHG 1 9/27/01 FIGURE 4-35. Members dented in a bay (repairs by welded sleeve). Page 4-66 Par 4-95"
+        },
+        {
+          "page": "4-12",
+          "pdf_page": 152,
+          "score": 0.722,
+          "excerpt": "AC 43.13-1B 9/8/98 (1) The acceptable drill size for rivets may be found in Metallic Materials and Ele\ufffements for Flight Vehicle Structure (MIL-HDBK-5). (2) Avoid drilling oversized holes or otherwise decreasing the effective tensile areas of wing-spar capstrips, wing, fuselage, fin\ufffelongitudinal stringers, or highly-stressed ten\ufffesile members. Make all repairs, or reinforce\ufffements, to such members in"
+        },
+        {
+          "page": "4-64",
+          "pdf_page": 204,
+          "score": 0.719,
+          "excerpt": "AC 43.13-1B CHG 1 9/27/01 FIGURE 4-34. Finger patch repairs for members dented at a cluster. Page 4-64 Par 4-91"
+        },
+        {
+          "page": "4-26",
+          "pdf_page": 167,
+          "score": 0.719,
+          "excerpt": "ound tubing, may be repaired by the addition of suitable re\ufffeinforcement. (Acceptable methods of repair are shown in figures 4-13 and 4-14.) These examples deal with types of ribs commonly found in small and medium size aircraft. Re\ufffepair schemes developed by the aircraft manu\ufffefacturer are acceptable, but any other methods of reinforcement are major repairs and require approved data. d. Trailing and"
+        }
+      ],
+      "advice": {
+        "summary": "Drone inspection identified one confirmed dent (defect #6) and three unconfirmed potential dents (defects #7, #8, #9) on the left wing of an Airbus A320. Specific dent evaluation limits and repair schemes for this aircraft are not covered in the indexed manual - refer to the aircraft SRM/AMM.",
+        "actions": [
+          {
+            "step": "Ensure all repairs or reinforcements to wing members are made in accordance with factory recommendations or with the specific approval of an FAA representative.",
+            "reference": "[FAA AC 43.13-1B, Page 4-12]"
+          },
+          {
+            "step": "Consult aircraft manufacturer repair schemes for acceptable reinforcement or repair methods, as specific A320 wing skin dent limits are not covered in the indexed manual - refer to the aircraft SRM/AMM.",
+            "reference": "[FAA AC 43.13-1B, Page 4-26]"
+          }
+        ],
+        "verification": "Perform a physical visual and dimensional inspection on the left wing structure to confirm the presence, depth, and area of defects #7, #8, and #9, and to measure dent depth on confirmed defect #6.",
+        "urgency": "before next flight"
+      },
+      "citations_verified": true,
+      "unverified_pages": []
+    }
+  ]
+}
